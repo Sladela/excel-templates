@@ -102,10 +102,11 @@ Work in short sprints, then close the project well.
 
 
 
+
 <!-- business -->
 ## Business analysis templates
 
-**78 Excel files to analyse sales, customers, prices, stock, logistics, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
+**79 Excel files to analyse sales, customers, prices, stock, logistics, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
 
 **[See them on the website](https://sladela.github.io/project-management-templates/business.html)**
 
@@ -157,6 +158,7 @@ Set a target, follow it, and know what you owe to your customers and your team.
 | <a href="images/b_Sales_Forecast.png"><img src="images/b_Sales_Forecast.png" width="220" alt="Sales Forecast"></a> | **[Sales Forecast](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Sales_Forecast.xlsx)** | How much you will sell in the next months. |
 | <a href="images/b_Rebate_Tracker.png"><img src="images/b_Rebate_Tracker.png" width="220" alt="Rebate Tracker"></a> | **[Rebate Tracker](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Rebate_Tracker.xlsx)** | The rebate (year-end bonus) of each customer: which tier they reached and what is missing for the next one. |
 | <a href="images/b_Sales_Bonus_Calculator.png"><img src="images/b_Sales_Bonus_Calculator.png" width="220" alt="Sales Bonus Calculator"></a> | **[Sales Bonus Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Sales_Bonus_Calculator.xlsx)** | How much commission and bonus each sales person gets. |
+| <a href="images/b_Rebate_Calculator.png"><img src="images/b_Rebate_Calculator.png" width="220" alt="Rebate Calculator"></a> | **[Rebate Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Rebate_Calculator.xlsx)** | Every kind of rebate in one list: money, credit for licences, cross rebates, growth, free units and more. |
 
 ### Prices, packs and margins
 
