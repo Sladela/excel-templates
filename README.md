@@ -1,6 +1,6 @@
 # Project Management Templates
 
-**47 free Excel templates for projects, plus one workbook that joins the main ones.** They have charts, key numbers and colours, and no macros.
+**47 free Excel templates for projects, plus one workbook that joins the main ones.** They have charts, key numbers and colours, and no macros. There are also [57 templates to analyse a business](#business-analysis-templates).
 
 **[Search and download on the website](https://sladela.github.io/project-management-templates/)**
 
@@ -98,6 +98,139 @@ Work in short sprints, then close the project well.
 | <a href="images/Lessons_Learned.png"><img src="images/Lessons_Learned.png" width="220" alt="Lessons Learned"></a> | **[Lessons Learned](https://github.com/Sladela/project-management-templates/raw/main/agile-closing/Lessons_Learned.xlsx)** | What worked, what did not, and what to do next time. |
 | <a href="images/Project_Closure_Report.png"><img src="images/Project_Closure_Report.png" width="220" alt="Project Closure Report"></a> | **[Project Closure Report](https://github.com/Sladela/project-management-templates/raw/main/agile-closing/Project_Closure_Report.xlsx)** | The final report: what we promised, what we delivered and what stays open. |
 | <a href="images/Sprint_Backlog.png"><img src="images/Sprint_Backlog.png" width="220" alt="Sprint Backlog"></a> | **[Sprint Backlog](https://github.com/Sladela/project-management-templates/raw/main/agile-closing/Sprint_Backlog.xlsx)** | The work of one sprint (one or two weeks) with its points. |
+
+<!-- business -->
+## Business analysis templates
+
+**57 Excel files to analyse sales, customers, prices, stock, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
+
+**[See them on the website](https://sladela.github.io/project-management-templates/business.html)**
+
+### Sales
+
+What you sell, to whom, and why it changes.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_Sales_by_Customer.png"><img src="images/b_Sales_by_Customer.png" width="220" alt="Sales by Customer"></a> | **[Sales by Customer](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_by_Customer.xlsx)** | How much each customer buys, compared with last year. |
+| <a href="images/b_Sales_by_Product_Family.png"><img src="images/b_Sales_by_Product_Family.png" width="220" alt="Sales by Product Family"></a> | **[Sales by Product Family](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_by_Product_Family.xlsx)** | How much each family of products sells, compared with last year. |
+| <a href="images/b_Sales_by_Agent.png"><img src="images/b_Sales_by_Agent.png" width="220" alt="Sales by Agent"></a> | **[Sales by Agent](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_by_Agent.xlsx)** | How much each sales person sells, compared with last year and with the target. |
+| <a href="images/b_Sales_by_Country.png"><img src="images/b_Sales_by_Country.png" width="220" alt="Sales by Country"></a> | **[Sales by Country](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_by_Country.xlsx)** | How much each country sells, and how much each customer buys there. |
+| <a href="images/b_Sales_Month_by_Month.png"><img src="images/b_Sales_Month_by_Month.png" width="220" alt="Sales Month by Month"></a> | **[Sales Month by Month](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_Month_by_Month.xlsx)** | The sales of each month, compared with last year and with the target. |
+| <a href="images/b_New_Customers.png"><img src="images/b_New_Customers.png" width="220" alt="New Customers"></a> | **[New Customers](https://github.com/Sladela/project-management-templates/raw/main/business/sales/New_Customers.xlsx)** | How many new customers you won this year, in which product line and how much they buy. |
+| <a href="images/b_Customers_by_Product_Line.png"><img src="images/b_Customers_by_Product_Line.png" width="220" alt="Customers by Product Line"></a> | **[Customers by Product Line](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Customers_by_Product_Line.xlsx)** | Who buys what, who buys more than one line, and what you can offer to each one. |
+| <a href="images/b_Sleeping_Customers.png"><img src="images/b_Sleeping_Customers.png" width="220" alt="Sleeping Customers"></a> | **[Sleeping Customers](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sleeping_Customers.xlsx)** | Which customers stopped buying, compared with how often they normally order. |
+| <a href="images/b_Price_Volume_Mix_Analysis.png"><img src="images/b_Price_Volume_Mix_Analysis.png" width="220" alt="Price Volume Mix Analysis"></a> | **[Price Volume Mix Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Price_Volume_Mix_Analysis.xlsx)** | Why the sales changed: price, quantity, kind of products, new and stopped products. |
+| <a href="images/b_Sales_Funnel.png"><img src="images/b_Sales_Funnel.png" width="220" alt="Sales Funnel"></a> | **[Sales Funnel](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_Funnel.xlsx)** | How many contacts become customers, and in which step you lose them. |
+| <a href="images/b_Win_Loss_Analysis.png"><img src="images/b_Win_Loss_Analysis.png" width="220" alt="Win Loss Analysis"></a> | **[Win Loss Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Win_Loss_Analysis.xlsx)** | Why you win or lose your offers, and against whom. |
+
+### Customers and products
+
+Which ones bring the money, which ones leave, and what new products add.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_ABC_Analysis.png"><img src="images/b_ABC_Analysis.png" width="220" alt="ABC Analysis"></a> | **[ABC Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/ABC_Analysis.xlsx)** | Which few products or customers bring most of the money. |
+| <a href="images/b_ABC_XYZ_Analysis.png"><img src="images/b_ABC_XYZ_Analysis.png" width="220" alt="ABC XYZ Analysis"></a> | **[ABC XYZ Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/ABC_XYZ_Analysis.xlsx)** | Which products bring the money, and which ones you can predict. |
+| <a href="images/b_RFM_Customer_Analysis.png"><img src="images/b_RFM_Customer_Analysis.png" width="220" alt="RFM Customer Analysis"></a> | **[RFM Customer Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/RFM_Customer_Analysis.xlsx)** | Your best customers by last purchase, number of orders and money. |
+| <a href="images/b_BCG_Matrix.png"><img src="images/b_BCG_Matrix.png" width="220" alt="BCG Matrix"></a> | **[BCG Matrix](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/BCG_Matrix.xlsx)** | Which products deserve money: stars, cash cows, questions and dogs. |
+| <a href="images/b_Customer_Profitability.png"><img src="images/b_Customer_Profitability.png" width="220" alt="Customer Profitability"></a> | **[Customer Profitability](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/Customer_Profitability.xlsx)** | What each customer really leaves after all the costs, also the hidden ones. |
+| <a href="images/b_Customer_Retention.png"><img src="images/b_Customer_Retention.png" width="220" alt="Customer Retention"></a> | **[Customer Retention](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/Customer_Retention.xlsx)** | How many new customers stay with you after 3, 6, 9 months and more. |
+| <a href="images/b_Customer_Lifetime_Value.png"><img src="images/b_Customer_Lifetime_Value.png" width="220" alt="Customer Lifetime Value"></a> | **[Customer Lifetime Value](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/Customer_Lifetime_Value.xlsx)** | How much a customer leaves in all the years, and how much you can spend to win one. |
+| <a href="images/b_Customer_Concentration.png"><img src="images/b_Customer_Concentration.png" width="220" alt="Customer Concentration"></a> | **[Customer Concentration](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/Customer_Concentration.xlsx)** | How much you depend on a few customers. |
+| <a href="images/b_New_Product_Sales.png"><img src="images/b_New_Product_Sales.png" width="220" alt="New Product Sales"></a> | **[New Product Sales](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/New_Product_Sales.xlsx)** | How much the new products sell in the year, compared with all the sales. |
+| <a href="images/b_New_Product_Idea_Score.png"><img src="images/b_New_Product_Idea_Score.png" width="220" alt="New Product Idea Score"></a> | **[New Product Idea Score](https://github.com/Sladela/project-management-templates/raw/main/business/customers-products/New_Product_Idea_Score.xlsx)** | Which product ideas you should study first. |
+
+### Targets, forecasts and rebates
+
+Set a target, follow it, and know what you owe to your customers and your team.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_Set_a_Sales_Target.png"><img src="images/b_Set_a_Sales_Target.png" width="220" alt="Set a Sales Target"></a> | **[Set a Sales Target](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Set_a_Sales_Target.xlsx)** | Find a good target for the year in five different ways. |
+| <a href="images/b_Sales_Target_by_Person.png"><img src="images/b_Sales_Target_by_Person.png" width="220" alt="Sales Target by Person"></a> | **[Sales Target by Person](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Sales_Target_by_Person.xlsx)** | Divide the target of the year between the sales people in a fair way. |
+| <a href="images/b_Sales_Target_Follow_up.png"><img src="images/b_Sales_Target_Follow_up.png" width="220" alt="Sales Target Follow-up"></a> | **[Sales Target Follow-up](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Sales_Target_Follow_up.xlsx)** | Are you going to reach the target of the year? Month by month. |
+| <a href="images/b_Sales_Seasonality.png"><img src="images/b_Sales_Seasonality.png" width="220" alt="Sales Seasonality"></a> | **[Sales Seasonality](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Sales_Seasonality.xlsx)** | Which months sell more and which sell less, every year. |
+| <a href="images/b_Sales_Forecast.png"><img src="images/b_Sales_Forecast.png" width="220" alt="Sales Forecast"></a> | **[Sales Forecast](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Sales_Forecast.xlsx)** | How much you will sell in the next months. |
+| <a href="images/b_Rebate_Tracker.png"><img src="images/b_Rebate_Tracker.png" width="220" alt="Rebate Tracker"></a> | **[Rebate Tracker](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Rebate_Tracker.xlsx)** | The rebate (year-end bonus) of each customer: which tier they reached and what is missing for the next one. |
+| <a href="images/b_Sales_Bonus_Calculator.png"><img src="images/b_Sales_Bonus_Calculator.png" width="220" alt="Sales Bonus Calculator"></a> | **[Sales Bonus Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/targets-rebates/Sales_Bonus_Calculator.xlsx)** | How much commission and bonus each sales person gets. |
+
+### Prices, packs and margins
+
+Find a price, compare it and see what it leaves.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_Pack_Price_Calculator.png"><img src="images/b_Pack_Price_Calculator.png" width="220" alt="Pack Price Calculator"></a> | **[Pack Price Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Pack_Price_Calculator.xlsx)** | Find the price of one pack: cost, price of each piece alone, discount and profit. |
+| <a href="images/b_Pack_Comparison.png"><img src="images/b_Pack_Comparison.png" width="220" alt="Pack Comparison"></a> | **[Pack Comparison](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Pack_Comparison.xlsx)** | All your packs side by side: which one sells, which one leaves money. |
+| <a href="images/b_Hardware_and_Licence_Model.png"><img src="images/b_Hardware_and_Licence_Model.png" width="220" alt="Hardware and Licence Model"></a> | **[Hardware and Licence Model](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Hardware_and_Licence_Model.xlsx)** | Four or more ways to sell a device that needs a yearly licence: which one leaves more money? |
+| <a href="images/b_Break_even_Analysis.png"><img src="images/b_Break_even_Analysis.png" width="220" alt="Break-even Analysis"></a> | **[Break-even Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Break_even_Analysis.xlsx)** | How many units you must sell to pay all your costs. |
+| <a href="images/b_Discount_Effect.png"><img src="images/b_Discount_Effect.png" width="220" alt="Discount Effect"></a> | **[Discount Effect](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Discount_Effect.xlsx)** | How many more units you must sell when you give a discount. |
+| <a href="images/b_Price_Elasticity.png"><img src="images/b_Price_Elasticity.png" width="220" alt="Price Elasticity"></a> | **[Price Elasticity](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Price_Elasticity.xlsx)** | How much the units change when you move the price, and which price leaves more money. |
+| <a href="images/b_Competitor_Price_Comparison.png"><img src="images/b_Competitor_Price_Comparison.png" width="220" alt="Competitor Price Comparison"></a> | **[Competitor Price Comparison](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Competitor_Price_Comparison.xlsx)** | Your prices against four competitors, product by product. |
+| <a href="images/b_Contribution_Margin.png"><img src="images/b_Contribution_Margin.png" width="220" alt="Contribution Margin"></a> | **[Contribution Margin](https://github.com/Sladela/project-management-templates/raw/main/business/prices-packs/Contribution_Margin.xlsx)** | How much each product leaves to pay the fixed costs of the company. |
+
+### Stock
+
+What to order, how much and when, so that you do not run out.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_Stock_Planner.png"><img src="images/b_Stock_Planner.png" width="220" alt="Stock Planner"></a> | **[Stock Planner](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Stock_Planner.xlsx)** | What to order today, how much, and the day when each item runs out. |
+| <a href="images/b_Safety_Stock_Calculator.png"><img src="images/b_Safety_Stock_Calculator.png" width="220" alt="Safety Stock Calculator"></a> | **[Safety Stock Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Safety_Stock_Calculator.xlsx)** | How many units to keep only for bad surprises. |
+| <a href="images/b_Best_Order_Size.png"><img src="images/b_Best_Order_Size.png" width="220" alt="Best Order Size"></a> | **[Best Order Size](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Best_Order_Size.xlsx)** | The order size that costs the least: not too many deliveries and not too much stock (EOQ). |
+| <a href="images/b_Stock_for_Packs.png"><img src="images/b_Stock_for_Packs.png" width="220" alt="Stock for Packs"></a> | **[Stock for Packs](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Stock_for_Packs.xlsx)** | Can you build the packs of the month, when the same piece goes in several packs? |
+| <a href="images/b_Stock_Forecast.png"><img src="images/b_Stock_Forecast.png" width="220" alt="Stock Forecast"></a> | **[Stock Forecast](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Stock_Forecast.xlsx)** | One item, twelve months: will you run out, and when? |
+| <a href="images/b_Slow_Stock_Report.png"><img src="images/b_Slow_Stock_Report.png" width="220" alt="Slow Stock Report"></a> | **[Slow Stock Report](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Slow_Stock_Report.xlsx)** | Which stock does not move and how much money sleeps in it. |
+
+### Licences
+
+Which devices have a licence, which ones end soon and which ones you can win back.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_Licences_in_Force_by_Distributor.png"><img src="images/b_Licences_in_Force_by_Distributor.png" width="220" alt="Licences in Force by Distributor"></a> | **[Licences in Force by Distributor](https://github.com/Sladela/project-management-templates/raw/main/business/licences/Licences_in_Force_by_Distributor.xlsx)** | What percentage of the devices of each distributor has a licence in force. |
+| <a href="images/b_Licences_About_to_End.png"><img src="images/b_Licences_About_to_End.png" width="220" alt="Licences About to End"></a> | **[Licences About to End](https://github.com/Sladela/project-management-templates/raw/main/business/licences/Licences_About_to_End.xlsx)** | Which licences end in the next months, and whom to call first. |
+| <a href="images/b_Ended_Licences_Win_Back.png"><img src="images/b_Ended_Licences_Win_Back.png" width="220" alt="Ended Licences Win Back"></a> | **[Ended Licences Win Back](https://github.com/Sladela/project-management-templates/raw/main/business/licences/Ended_Licences_Win_Back.xlsx)** | Which old licences you can win back, and how much money they are worth. |
+| <a href="images/b_Licence_Renewal_Rate.png"><img src="images/b_Licence_Renewal_Rate.png" width="220" alt="Licence Renewal Rate"></a> | **[Licence Renewal Rate](https://github.com/Sladela/project-management-templates/raw/main/business/licences/Licence_Renewal_Rate.xlsx)** | How many licences renew each month, and how many devices with a licence you have at the end. |
+
+### Finance
+
+Profit, cash, investments and customers who pay late.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_Investment_Analysis.png"><img src="images/b_Investment_Analysis.png" width="220" alt="Investment Analysis"></a> | **[Investment Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/finance/Investment_Analysis.xlsx)** | Is an investment worth it? Value today, yearly return and time to win the money back. |
+| <a href="images/b_DuPont_Analysis.png"><img src="images/b_DuPont_Analysis.png" width="220" alt="DuPont Analysis"></a> | **[DuPont Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/finance/DuPont_Analysis.xlsx)** | Why the return for the owners goes up or down: margin, speed or debt. |
+| <a href="images/b_Budget_and_Real.png"><img src="images/b_Budget_and_Real.png" width="220" alt="Budget and Real"></a> | **[Budget and Real](https://github.com/Sladela/project-management-templates/raw/main/business/finance/Budget_and_Real.xlsx)** | The plan against what really happened, line by line. |
+| <a href="images/b_Cash_Flow_Forecast.png"><img src="images/b_Cash_Flow_Forecast.png" width="220" alt="Cash Flow Forecast"></a> | **[Cash Flow Forecast](https://github.com/Sladela/project-management-templates/raw/main/business/finance/Cash_Flow_Forecast.xlsx)** | Will there be enough money in the bank each month? |
+| <a href="images/b_Late_Payments.png"><img src="images/b_Late_Payments.png" width="220" alt="Late Payments"></a> | **[Late Payments](https://github.com/Sladela/project-management-templates/raw/main/business/finance/Late_Payments.xlsx)** | Who owes you money, how much and since when. |
+| <a href="images/b_Scenario_Analysis.png"><img src="images/b_Scenario_Analysis.png" width="220" alt="Scenario Analysis"></a> | **[Scenario Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/finance/Scenario_Analysis.xlsx)** | What happens in a bad, a normal and a good year. |
+| <a href="images/b_Stock_Comparison.png"><img src="images/b_Stock_Comparison.png" width="220" alt="Stock Comparison"></a> | **[Stock Comparison](https://github.com/Sladela/project-management-templates/raw/main/business/finance/Stock_Comparison.xlsx)** | Compare shares of companies with the same questions: price, growth, quality, dividend and debt. |
+| <a href="images/b_Profit_and_Loss_in_Percent.png"><img src="images/b_Profit_and_Loss_in_Percent.png" width="220" alt="Profit and Loss in Percent"></a> | **[Profit and Loss in Percent](https://github.com/Sladela/project-management-templates/raw/main/business/finance/Profit_and_Loss_in_Percent.xlsx)** | Where each 100 that you sell goes, compared over three years. |
+
+### Strategy
+
+Your market, your competitors and where to start.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_SWOT_Analysis.png"><img src="images/b_SWOT_Analysis.png" width="220" alt="SWOT Analysis"></a> | **[SWOT Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/strategy/SWOT_Analysis.xlsx)** | Strengths, weaknesses, opportunities and threats, with points, so that you know where to start. |
+| <a href="images/b_Five_Forces_Analysis.png"><img src="images/b_Five_Forces_Analysis.png" width="220" alt="Five Forces Analysis"></a> | **[Five Forces Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/strategy/Five_Forces_Analysis.xlsx)** | How hard your market is: competitors, new ones, suppliers, customers and other solutions. |
+| <a href="images/b_Competitor_Comparison.png"><img src="images/b_Competitor_Comparison.png" width="220" alt="Competitor Comparison"></a> | **[Competitor Comparison](https://github.com/Sladela/project-management-templates/raw/main/business/strategy/Competitor_Comparison.xlsx)** | You against three competitors, question by question. |
+
+### New Product Study
+
+Should you launch a product? Ideas, market, price, sales plan and risks, step by step.
+
+- [Empty file](https://github.com/Sladela/project-management-templates/raw/main/business/new-product-study/New_Product_Study.xlsx)
+- [Example](https://github.com/Sladela/project-management-templates/raw/main/business/new-product-study/New_Product_Study_Example.xlsx)
+
+### KPIs
+
+Six files that calculate 197 KPIs, and a [dictionary in simple words](https://sladela.github.io/project-management-templates/kpis.html): [Sales](https://github.com/Sladela/project-management-templates/raw/main/kpi-templates/Sales_KPIs.xlsx), [Marketing](https://github.com/Sladela/project-management-templates/raw/main/kpi-templates/Marketing_KPIs.xlsx), [Logistics](https://github.com/Sladela/project-management-templates/raw/main/kpi-templates/Logistics_KPIs.xlsx), [Operations](https://github.com/Sladela/project-management-templates/raw/main/kpi-templates/Operations_KPIs.xlsx), [Accounting](https://github.com/Sladela/project-management-templates/raw/main/kpi-templates/Accounting_KPIs.xlsx), [Finance](https://github.com/Sladela/project-management-templates/raw/main/kpi-templates/Finance_KPIs.xlsx).
+
+<!-- /business -->
 
 ## How to use them
 
