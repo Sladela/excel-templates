@@ -99,10 +99,11 @@ Work in short sprints, then close the project well.
 | <a href="images/Project_Closure_Report.png"><img src="images/Project_Closure_Report.png" width="220" alt="Project Closure Report"></a> | **[Project Closure Report](https://github.com/Sladela/project-management-templates/raw/main/agile-closing/Project_Closure_Report.xlsx)** | The final report: what we promised, what we delivered and what stays open. |
 | <a href="images/Sprint_Backlog.png"><img src="images/Sprint_Backlog.png" width="220" alt="Sprint Backlog"></a> | **[Sprint Backlog](https://github.com/Sladela/project-management-templates/raw/main/agile-closing/Sprint_Backlog.xlsx)** | The work of one sprint (one or two weeks) with its points. |
 
+
 <!-- business -->
 ## Business analysis templates
 
-**57 Excel files to analyse sales, customers, prices, stock, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
+**77 Excel files to analyse sales, customers, prices, stock, logistics, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
 
 **[See them on the website](https://sladela.github.io/project-management-templates/business.html)**
 
@@ -183,6 +184,33 @@ What to order, how much and when, so that you do not run out.
 | <a href="images/b_Stock_Forecast.png"><img src="images/b_Stock_Forecast.png" width="220" alt="Stock Forecast"></a> | **[Stock Forecast](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Stock_Forecast.xlsx)** | One item, twelve months: will you run out, and when? |
 | <a href="images/b_Slow_Stock_Report.png"><img src="images/b_Slow_Stock_Report.png" width="220" alt="Slow Stock Report"></a> | **[Slow Stock Report](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Slow_Stock_Report.xlsx)** | Which stock does not move and how much money sleeps in it. |
 
+### Logistics
+
+What it costs to send, bring and store your goods, and when they arrive.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="images/b_Incoterms_Who_Pays.png"><img src="images/b_Incoterms_Who_Pays.png" width="220" alt="Incoterms Who Pays"></a> | **[Incoterms Who Pays](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Incoterms_Who_Pays.xlsx)** | Who pays each step, you or the customer, in the 11 Incoterms. |
+| <a href="images/b_Incoterms_Cost_Calculator.png"><img src="images/b_Incoterms_Cost_Calculator.png" width="220" alt="Incoterms Cost Calculator"></a> | **[Incoterms Cost Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Incoterms_Cost_Calculator.xlsx)** | How much you must ask for the same shipment in EXW, FOB, CIF, DAP, DDP and all the others. |
+| <a href="images/b_Pallet_Cost_by_Incoterm.png"><img src="images/b_Pallet_Cost_by_Incoterm.png" width="220" alt="Pallet Cost by Incoterm"></a> | **[Pallet Cost by Incoterm](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Pallet_Cost_by_Incoterm.xlsx)** | What a pallet and one unit cost in each Incoterm, with more or fewer units on the pallet. |
+| <a href="images/b_Pallet_Loading_Calculator.png"><img src="images/b_Pallet_Loading_Calculator.png" width="220" alt="Pallet Loading Calculator"></a> | **[Pallet Loading Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Pallet_Loading_Calculator.xlsx)** | How many boxes and units fit on one pallet, and how many pallets an order needs. |
+| <a href="images/b_Container_and_Truck_Loading.png"><img src="images/b_Container_and_Truck_Loading.png" width="220" alt="Container and Truck Loading"></a> | **[Container and Truck Loading](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Container_and_Truck_Loading.xlsx)** | How many pallets fit in a truck or a container, and which one is cheaper for each unit. |
+| <a href="images/b_Compare_Supplier_Offers.png"><img src="images/b_Compare_Supplier_Offers.png" width="220" alt="Compare Supplier Offers"></a> | **[Compare Supplier Offers](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Compare_Supplier_Offers.xlsx)** | Compare offers with different Incoterms: what each one really costs at your door. |
+| <a href="images/b_Shipment_Cost_by_Product.png"><img src="images/b_Shipment_Cost_by_Product.png" width="220" alt="Shipment Cost by Product"></a> | **[Shipment Cost by Product](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Shipment_Cost_by_Product.xlsx)** | Share the transport, insurance and customs of one shipment between its products. |
+| <a href="images/b_Chargeable_Weight_Calculator.png"><img src="images/b_Chargeable_Weight_Calculator.png" width="220" alt="Chargeable Weight Calculator"></a> | **[Chargeable Weight Calculator](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Chargeable_Weight_Calculator.xlsx)** | The weight that the carrier will charge: the real one or the one of the space. |
+| <a href="images/b_Transport_Comparison.png"><img src="images/b_Transport_Comparison.png" width="220" alt="Transport Comparison"></a> | **[Transport Comparison](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Transport_Comparison.xlsx)** | Truck, ship, plane or train: which one costs less when you also count the time. |
+| <a href="images/b_Freight_Invoice_Check.png"><img src="images/b_Freight_Invoice_Check.png" width="220" alt="Freight Invoice Check"></a> | **[Freight Invoice Check](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Freight_Invoice_Check.xlsx)** | Check that the carrier charges what you agreed. |
+| <a href="images/b_On_Time_Deliveries.png"><img src="images/b_On_Time_Deliveries.png" width="220" alt="On Time Deliveries"></a> | **[On Time Deliveries](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/On_Time_Deliveries.xlsx)** | How many orders arrive on time, complete and without damage (OTIF). |
+| <a href="images/b_Carrier_Comparison.png"><img src="images/b_Carrier_Comparison.png" width="220" alt="Carrier Comparison"></a> | **[Carrier Comparison](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Carrier_Comparison.xlsx)** | Which carrier is better for you: price, dates, damage and speed together. |
+| <a href="images/b_Order_Date_Planner.png"><img src="images/b_Order_Date_Planner.png" width="220" alt="Order Date Planner"></a> | **[Order Date Planner](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Order_Date_Planner.xlsx)** | When you must order so that the goods arrive in time. |
+| <a href="images/b_Truck_Cost_per_Kilometre.png"><img src="images/b_Truck_Cost_per_Kilometre.png" width="220" alt="Truck Cost per Kilometre"></a> | **[Truck Cost per Kilometre](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Truck_Cost_per_Kilometre.xlsx)** | What one kilometre really costs with your own truck, and what a trip costs. |
+| <a href="images/b_Warehouse_Cost_per_Pallet.png"><img src="images/b_Warehouse_Cost_per_Pallet.png" width="220" alt="Warehouse Cost per Pallet"></a> | **[Warehouse Cost per Pallet](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Warehouse_Cost_per_Pallet.xlsx)** | What it costs to keep a pallet, to receive it, to prepare an order line and to send it. |
+| <a href="images/b_Best_Box_Position.png"><img src="images/b_Best_Box_Position.png" width="220" alt="Best Box Position"></a> | **[Best Box Position](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Best_Box_Position.xlsx)** | The best way to put one box in your pallets and shipping boxes: standing, lying or turned. |
+| <a href="images/b_Order_Monitor.png"><img src="images/b_Order_Monitor.png" width="220" alt="Order Monitor"></a> | **[Order Monitor](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Order_Monitor.xlsx)** | Every order in one list: production, shipping, carrier, delivery and incidents. |
+| <a href="images/b_Transport_Claims.png"><img src="images/b_Transport_Claims.png" width="220" alt="Transport Claims"></a> | **[Transport Claims](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Transport_Claims.xlsx)** | Claims to the carriers: what you ask, until when, and what you get back. |
+| <a href="images/b_Daily_Dispatch_Plan.png"><img src="images/b_Daily_Dispatch_Plan.png" width="220" alt="Daily Dispatch Plan"></a> | **[Daily Dispatch Plan](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Daily_Dispatch_Plan.xlsx)** | What leaves the warehouse today: hour, carrier, pallets, weight and papers. |
+| <a href="images/b_Order_Lead_Time.png"><img src="images/b_Order_Lead_Time.png" width="220" alt="Order Lead Time"></a> | **[Order Lead Time](https://github.com/Sladela/project-management-templates/raw/main/business/logistics/Order_Lead_Time.xlsx)** | How many days each part of an order takes, and where you lose the time. |
+
 ### Licences
 
 Which devices have a licence, which ones end soon and which ones you can win back.
@@ -225,6 +253,13 @@ Should you launch a product? Ideas, market, price, sales plan and risks, step by
 
 - [Empty file](https://github.com/Sladela/project-management-templates/raw/main/business/new-product-study/New_Product_Study.xlsx)
 - [Example](https://github.com/Sladela/project-management-templates/raw/main/business/new-product-study/New_Product_Study_Example.xlsx)
+
+### Order Packing Planner
+
+From the units of an order to the boxes, the cases and the pallets, with the best position of each box.
+
+- [Empty file](https://github.com/Sladela/project-management-templates/raw/main/business/order-packing-planner/Order_Packing_Planner.xlsx)
+- [Example](https://github.com/Sladela/project-management-templates/raw/main/business/order-packing-planner/Order_Packing_Planner_Example.xlsx)
 
 ### KPIs
 
