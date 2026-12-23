@@ -100,6 +100,7 @@ Work in short sprints, then close the project well.
 | <a href="images/Sprint_Backlog.png"><img src="images/Sprint_Backlog.png" width="220" alt="Sprint Backlog"></a> | **[Sprint Backlog](https://github.com/Sladela/project-management-templates/raw/main/agile-closing/Sprint_Backlog.xlsx)** | The work of one sprint (one or two weeks) with its points. |
 
 
+
 <!-- business -->
 ## Business analysis templates
 
@@ -260,6 +261,10 @@ From the units of an order to the boxes, the cases and the pallets, with the bes
 
 - [Empty file](https://github.com/Sladela/project-management-templates/raw/main/business/order-packing-planner/Order_Packing_Planner.xlsx)
 - [Example](https://github.com/Sladela/project-management-templates/raw/main/business/order-packing-planner/Order_Packing_Planner_Example.xlsx)
+
+### 3D pallet loader
+
+Write the boxes of an order and see in 3D how to put them on pallets, step by step: [open the page](https://sladela.github.io/project-management-templates/pallet-3d.html).
 
 ### KPIs
 

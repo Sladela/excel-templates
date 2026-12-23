@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Pallet Loader: see how to put your boxes on a pallet</title>
+<meta name="description" content="Write the boxes of an order and see in 3D how to put them on pallets, step by step. Free, with no sign-up. Your data stays in your browser.">
+<meta property="og:title" content="3D Pallet Loader"><meta property="og:description" content="Write the boxes of an order and see in 3D how to put them on pallets, step by step."><meta property="og:image" content="https://sladela.github.io/project-management-templates/images/pallet_3d.png"><meta property="og:url" content="https://sladela.github.io/project-management-templates/pallet-3d.html">
+<style>
+:root{--navy:#14213D;--em:#12A87B;--emd:#0A6B4E;--pale:#EEF1F5;--line:#D5DBE4;--ink:#14213D;--soft:#566176}
+*{box-sizing:border-box} body{margin:0;font:16px/1.5 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.in{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;border-bottom:6px solid var(--em)} header .in{padding-top:44px;padding-bottom:36px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0 0 12px;text-wrap:balance} header p{margin:0;max-width:60ch;font-size:18px;color:#DCE3F0}
+.act{display:flex;flex-wrap:wrap;gap:12px} .dl{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:11px 16px;border-radius:4px} .dl:hover{background:var(--emd)} .dl.two{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)} .dl.two:hover{background:var(--pale)}
+[hidden]{display:none!important} :focus-visible{outline:3px solid var(--em);outline-offset:2px}
+header a{color:#7FE3C4} .nav{margin:0 0 18px!important;font-size:16px!important}
+header a{color:#7FE3C4} .nav{margin:0 0 18px!important;font-size:16px!important} .card details{margin:0 0 14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)} .card summary{cursor:pointer;padding:9px 0;font-weight:700;color:var(--emd)} .card dl{margin:0 0 12px;font-size:15px} .card dt{font-weight:700} .card dd{margin:0 0 8px} .card .u{color:var(--emd)} .card .d{color:#A3201F}
+h2{font-size:24px;margin:0 0 6px;line-height:1.2} .sub{margin:0 0 16px;color:var(--soft);max-width:70ch}
+button,input,select,textarea{font:inherit;color:var(--ink)} :focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.bt{background:var(--navy);color:#fff;border:0;font-weight:700;padding:11px 16px;border-radius:4px;cursor:pointer} .bt:hover{background:var(--emd)} .bt.two{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)} .bt.two:hover{background:var(--pale)} .bt:disabled{opacity:.45;cursor:default}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px} .chip{font-size:15px;border:1px solid #8592A6;background:#fff;padding:8px 12px;border-radius:4px;cursor:pointer} .chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tw{overflow-x:auto;margin:0 0 14px} .ed{border-collapse:collapse;width:100%;min-width:820px} .ed th{font-size:14px;text-align:left;background:var(--navy);color:#fff;padding:8px;font-weight:700;vertical-align:bottom} .ed td{border:1px solid var(--line);padding:0} .ed td input:not([type=checkbox]){width:100%;border:0;padding:9px 8px;background:#fff;border-radius:0;max-width:none;font-variant-numeric:tabular-nums} .ed td input:focus{outline-offset:-3px} .ed td:nth-child(2) input{min-width:135px} .ed .n input{text-align:right} .ed .c{text-align:center} .ed input[type=checkbox]{width:20px;height:20px;accent-color:var(--emd);vertical-align:middle} .ed .k{width:38px;text-align:center;font-weight:700;color:#14213D} .ed .x{width:44px;text-align:center} .ed .x button{border:0;background:none;padding:9px 12px;cursor:pointer;color:var(--soft)} .ed td.bad input{background:#FBE3E1}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center} .opt{display:flex;gap:9px;align-items:flex-start;margin:14px 0 18px;max-width:70ch} .opt input{width:20px;height:20px;accent-color:var(--emd);flex:none;margin-top:2px}
+#msg{margin:14px 0 0;font-weight:700} #msg.err{color:#A3201F} progress{width:220px;height:12px;accent-color:var(--em)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:18px 0} .nums div{background:#fff;padding:12px 14px} .nums b{display:block;font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums} .nums span{color:var(--soft);font-size:15px}
+.work{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:24px} .v{position:relative;border:1px solid var(--line);background:linear-gradient(#EEF1F5,#fff)} #gl{display:block;width:100%;height:min(66vh,600px);touch-action:pan-y;cursor:grab} #gl:active{cursor:grabbing}
+.vb{display:flex;flex-wrap:wrap;gap:6px;padding:10px;background:#fff;border-top:1px solid var(--line)} .vb button{border:1px solid #8592A6;background:#fff;border-radius:4px;padding:7px 11px;font-size:15px;cursor:pointer} .vb button:hover{background:var(--pale)}
+.pl{padding:12px 10px;background:#fff;border-top:1px solid var(--line)} .pl label{display:block;font-weight:700;margin-bottom:6px} .pl .row{flex-wrap:nowrap} .pl input{flex:1;min-width:0;accent-color:var(--emd);height:28px}
+.st{list-style:none;margin:0;padding:0;max-height:min(80vh,740px);overflow:auto;border:1px solid var(--line)} .st button{display:grid;grid-template-columns:78px 1fr;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:10px;cursor:pointer} .st button[aria-current=true]{background:#E2F5EE} .st b{display:block} .st small{font-size:14px;color:var(--soft);display:block} .st .up{font-size:14px;font-weight:700;background:var(--pale);padding:7px 10px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:15px} .sw{display:inline-grid;place-items:center;width:22px;height:22px;border:1px solid #14213D;font-weight:700;font-size:13px;margin-right:7px;color:#14213D}
+.cmp{border-collapse:collapse;width:100%;max-width:820px} .cmp th,.cmp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)} .cmp td:nth-child(n+2),.cmp th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums} .cmp tr.on{background:#E2F5EE} .cmp button{text-align:left;border:0;background:none;padding:0;text-decoration:underline;color:var(--emd);cursor:pointer;font-weight:700}
+#good{border-left:0;margin:0 0 18px;font-size:18px;max-width:70ch} .how li{margin-bottom:7px;max-width:72ch} .how a,#good a{color:var(--emd)}
+dialog{border:0;padding:22px;width:min(680px,94vw)} dialog::backdrop{background:rgba(20,33,61,.7)} textarea{width:100%;height:190px;border:2px solid #8592A6;border-radius:4px;padding:10px;font-family:Consolas,monospace;font-size:14px}
+#pr{display:none}
+@media(max-width:900px){.work{grid-template-columns:minmax(0,1fr)} .st{max-height:420px} #gl{height:58vh}}
+@media print{body>*:not(#pr){display:none!important} #pr{display:block;font-size:11pt} #pr .pg{break-after:page} #pr img{width:100%;max-height:105mm;object-fit:contain} #pr table{border-collapse:collapse;width:100%} #pr td,#pr th{border:1px solid #999;padding:4px 6px;text-align:left} #pr svg{width:66px;height:44px} #pr tr{break-inside:avoid} *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<header><div class="in"><p class="nav"><a href="index.html">Projects</a> · <a href="business.html">Business analysis</a> · <a href="kpis.html">KPIs</a> · <b>3D pallet loader</b></p><h1>3D Pallet Loader</h1><p>Write the boxes of an order and see how to put them on the pallets, step by step. It tries many ways to stand, lay and turn each box and keeps the best one it finds.</p></div></header>
+<main class="in">
+<section><h2>1. Your boxes</h2><p class="sub">One line for each kind of box. Outside size in centimetres. The example below is invented: change it or clear it.</p>
+<div class="tw"><table class="ed" id="tb"><thead><tr><th></th><th>Name</th><th>Length, cm</th><th>Width, cm</th><th>Height, cm</th><th>Full box, kg</th><th>How many</th><th>Keep upright</th><th>Nothing on top</th><th></th></tr></thead><tbody></tbody></table></div>
+<div class="row"><button class="bt two" type="button" id="add">Add a box</button><button class="bt two" type="button" id="pst">Paste from Excel</button><button class="bt two" type="button" id="clr">Clear all</button><button class="bt two" type="button" id="exa">Load the example</button></div></section>
+<section><h2>2. Where do they go?</h2><p class="sub">Choose one, then change the sizes if yours are different.</p>
+<div class="chips" id="pre" role="group" aria-label="Pallet or case"></div>
+<div class="tw"><table class="ed" id="tc"><thead><tr></tr></thead><tbody></tbody></table></div>
+<label class="opt"><input type="checkbox" id="hv" checked><span><b>Heavy boxes at the bottom.</b> A box never sits on a lighter one. Without this rule you may need fewer pallets, but the lower boxes can break.</span></label>
+<div class="row"><button class="bt" type="button" id="go">Find the best way</button><progress id="pg" max="1" value="0" hidden></progress></div><p id="msg" role="status"></p></section>
+<section id="res" hidden><h2>3. How to load it</h2><p id="good"></p>
+<div class="tw" id="cw"><table class="cmp" id="cmp"></table></div>
+<div class="nums" id="nums"></div>
+<div class="chips" id="tabs" role="group" aria-label="Pallets"></div>
+<div class="work"><div><div class="v"><canvas id="gl" tabindex="0" aria-label="3D picture of the load. Use the arrow keys to turn it."></canvas><p id="nogl" hidden style="padding:20px">Your browser cannot draw 3D here. The steps still show each box seen from above.</p>
+<div class="pl"><label for="sl" id="sll">Step</label><div class="row"><button class="bt" type="button" id="play">Play</button><button class="bt two" type="button" id="prev" aria-label="Step before">‹</button><input type="range" id="sl" min="0" max="1" value="1"><button class="bt two" type="button" id="next" aria-label="Next step">›</button></div></div>
+<div class="vb"><button type="button" data-v="c">Corner</button><button type="button" data-v="b">Other corner</button><button type="button" data-v="f">Front</button><button type="button" data-v="s">Side</button><button type="button" data-v="t">From above</button><button type="button" data-z="1.15" aria-label="Closer">+</button><button type="button" data-z=".87" aria-label="Further">−</button></div></div>
+<ul class="lg" id="lg"></ul></div>
+<div><ol class="st" id="st"></ol></div></div>
+<div class="row" style="margin-top:20px"><button class="bt" type="button" id="prn">Print the loading sheets</button><button class="bt two" type="button" id="cpy">Copy the steps for Excel</button><button class="bt two" type="button" id="img">Save the picture</button><button class="bt two" type="button" id="onp" hidden>Put these cases on pallets</button></div></section>
+<section class="how" style="border:0"><h2>How it works</h2><ul>
+<li>It fills the pallet from the bottom to the top. At least 80% of the base of every box rests on something, and no box goes over the edge.</li>
+<li>It respects the total height, the wood of the pallet and the maximum weight that you write.</li>
+<li>It tries many different ways and keeps the best one. It cannot prove that no better way exists, except when it says so.</li>
+<li>It does not know how strong your cardboard is or how the pallet will be wrapped. Check those before you ship.</li>
+<li>Do your products use several boxes each? The <a href="business.html">Order Packing Planner</a> in Excel turns products into boxes. Then paste the boxes here.</li>
+<li>Your data stays in your browser. Nothing is sent anywhere.</li></ul></section>
+</main>
+<dialog id="dl" aria-labelledby="dlt"><h2 id="dlt">Paste from Excel</h2><p class="sub">Copy these columns in this order: name, length, width, height, kg of a full box, how many. Lines without sizes are left out.</p><textarea id="ta" aria-label="Copied cells"></textarea><div class="row" style="margin-top:14px"><button class="bt" type="button" id="use">Use these boxes</button><button class="bt two" type="button" id="cls">Close</button></div></dialog>
+<div id="pr"></div>
+<script>
+// Units: millimetres (whole numbers) and grams. No library.
+function makeSolver(types, opt) {
+  // types: {l,w,h,g,n,up,top}  up = keep upright, top = nothing on top
+  const SUP = 0.8, T = types.map((t, i) => {
+    const d = [t.l, t.w, t.h], o = [], seen = {};
+    const add = (a, b, c, pose) => { const k = a + '_' + b + '_' + c; if (!seen[k]) { seen[k] = 1; o.push({ l: a, w: b, h: c, pose }) } };
+    add(d[0], d[1], d[2], 0); add(d[1], d[0], d[2], 0);
+    if (!t.up) { add(d[0], d[2], d[1], 1); add(d[2], d[0], d[1], 1); add(d[1], d[2], d[0], 2); add(d[2], d[1], d[0], 2) }
+    return { ...t, i, o, v: t.l * t.w * t.h }
+  });
+  let R = Math.random; if (opt.seed != null) { let s = opt.seed >>> 0; R = () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 } }
+  const strips = (L, W, a, b) => { // best mix of straight and turned boxes in a rectangle, in two strips
+    let best = null;
+    for (const f of [0, 1]) { const LL = f ? W : L, WW = f ? L : W;
+      for (let k = 0; k * a <= LL; k++) { const c1 = k * Math.floor(WW / b), r = LL - k * a, m = Math.floor(r / b), q = Math.floor(WW / a), c = c1 + m * q;
+        if (!best || c > best.c) best = { c, f, k, n1: Math.floor(WW / b), m, q } } }
+    return best };
+  const cache = new Map();
+  const pattern = (L, W, a, b) => { const k = L + '|' + W + '|' + a + '|' + b; let p = cache.get(k);
+    if (!p) { const s = strips(L, W, a, b); p = { c: s.c, bl: [] };
+      if (s.k && s.n1) p.bl.push(s.f ? { x: 0, y: 0, l: b, w: a, nx: s.n1, ny: s.k } : { x: 0, y: 0, l: a, w: b, nx: s.k, ny: s.n1 });
+      if (s.m && s.q) p.bl.push(s.f ? { x: 0, y: s.k * a, l: a, w: b, nx: s.q, ny: s.m } : { x: s.k * a, y: 0, l: b, w: a, nx: s.m, ny: s.q });
+      if (cache.size > 60000) cache.clear(); cache.set(k, p) }
+    return p };
+
+  // fill one container level by level, from the bottom to the top
+  function fill(C, left, P) {
+    const H = C.h, B = []; let g = 0, vol = 0; const n = left.slice(); let top = 0;
+    const levels = [0], put = (t, o, x, y, z, nx, ny, nz) => { B.push({ t: t.i, l: o.l, w: o.w, h: o.h, pose: o.pose, x, y, z, nx, ny, nz }); const c = nx * ny * nz; n[t.i] -= c; g += c * t.g; vol += c * t.v; const e = z + nz * o.h; if (e > top) top = e; if (!t.top && !levels.includes(e)) { levels.push(e) } };
+    const rest = (t, x, y, l, w, z) => { if (!z) return true; let s = 0;
+      for (const b of B) if (b.z + b.nz * b.h === z) { const ox = Math.min(x + l, b.x + b.nx * b.l) - Math.max(x, b.x), oy = Math.min(y + w, b.y + b.ny * b.w) - Math.max(y, b.y);
+        if (ox > 0 && oy > 0) { const u = T[b.t]; if (u.top) return false; if (opt.heavy && t.g > u.g) return false; s += ox * oy } }
+      return s >= SUP * l * w - 1e-6 };
+    while (levels.length) {
+      levels.sort((a, b) => a - b); const z = levels.shift(), RH = H - z; if (RH <= 0) break;
+      for (let guard = 0; guard < 400; guard++) {
+        // map of this level
+        const xs = new Set([0, C.l]), ys = new Set([0, C.w]), ob = [], su = [];
+        for (const b of B) { const e = b.z + b.nz * b.h; if (e < z) continue; const r = [b.x, b.y, b.x + b.nx * b.l, b.y + b.ny * b.w]; if (e > z) ob.push(r); else if (!T[b.t].top) su.push(r); else ob.push(r); xs.add(r[0]); xs.add(r[2]); ys.add(r[1]); ys.add(r[3]) }
+        const X = [...xs].sort((a, b) => a - b), Y = [...ys].sort((a, b) => a - b), cx = X.length - 1, cy = Y.length - 1, M = [];
+        for (let i = 0; i < cx; i++) { M.push(new Uint8Array(cy)); for (let j = 0; j < cy; j++) { let v = z ? 1 : 2; for (const r of su) if (r[0] <= X[i] && r[2] >= X[i + 1] && r[1] <= Y[j] && r[3] >= Y[j + 1]) { v = 2; break } for (const r of ob) if (r[0] <= X[i] && r[2] >= X[i + 1] && r[1] <= Y[j] && r[3] >= Y[j + 1]) { v = 0; break } M[i][j] = v } }
+        const rects = [], key = new Set();
+        for (const lim of z ? [2, 1] : [2]) for (let i = 0; i < cx; i++) { const ok = new Uint8Array(cy).fill(1);
+          for (let e = i; e < cx; e++) { let any = 0; for (let j = 0; j < cy; j++) { ok[j] &= M[e][j] >= lim ? 1 : 0; any |= ok[j] } if (!any) break;
+            for (let j = 0; j < cy; j++) if (ok[j] && (!j || !ok[j - 1])) { let f = j; while (f + 1 < cy && ok[f + 1]) f++;
+              // keep only rectangles that cannot grow
+              let gl = i > 0, gr = e + 1 < cx; for (let q = j; q <= f && (gl || gr); q++) { if (gl && M[i - 1][q] < lim) gl = false; if (gr && M[e + 1][q] < lim) gr = false }
+              if (gl || gr) { j = f; continue }
+              const r = [X[i], Y[j], X[e + 1] - X[i], Y[f + 1] - Y[j]], k = r.join(); if (!key.has(k)) { key.add(k); rects.push(r) } j = f } } }
+        let best = null;
+        for (const r of rects) for (const t of T) { let m = n[t.i]; if (!m) continue; if (C.g && t.g) { m = Math.min(m, Math.floor((C.g - g + 1e-6) / t.g)); if (m < 1) continue }
+          for (const o of t.o) { if (o.h > RH) continue; const zz = t.top ? 1 : Math.floor(RH / o.h);
+            const test = (nx, ny, nz, bl) => { const c = bl ? bl.c * nz : nx * ny * nz, v = c * t.v, area = bl ? bl.c * o.l * o.w : nx * o.l * ny * o.w, lost = RH - nz * o.h;
+              let s = v * P.vol + (area / (r[2] * r[3])) * P.area * t.v * P.big + t.v * P.one;
+              if (nz === zz) s *= 1 + P.tall * (1 - lost / RH); if (!bl) { if (nx * o.l > r[2] - 5) s *= P.edge; if (ny * o.w > r[3] - 5) s *= P.edge }
+              if (t.top) s *= 1 - P.frag * Math.min(1, lost / H); if (P.dense) s *= 1 + P.dense * t.g / (t.v / 1e6 + 1) / 1000; s *= P.tw[t.i] * (1 + P.noise * R());
+              if (best && s <= best.s) return;
+              // corner of the rectangle that touches a wall
+              const L = bl ? r[2] : nx * o.l, W = bl ? r[3] : ny * o.w, x = !bl && r[0] > 0 && r[0] + r[2] === C.l ? r[0] + r[2] - L : r[0], y = !bl && r[1] > 0 && r[1] + r[3] === C.w ? r[1] + r[3] - W : r[1];
+              const bs = bl ? bl.bl.map(q => ({ o: { l: q.l, w: q.w, h: o.h, pose: o.pose }, x: x + q.x, y: y + q.y, nx: q.nx, ny: q.ny })) : [{ o, x, y, nx, ny }];
+              if (z) for (const q of bs) for (let i = 0; i < q.nx; i++) for (let j = 0; j < q.ny; j++) if (!rest(t, q.x + i * q.o.l, q.y + j * q.o.w, q.o.l, q.o.w, z)) return;
+              best = { s, t, nz, bs } };
+            if (o.l <= o.w || t.o.length === 1 || true) { const p = pattern(r[2], r[3], o.l, o.w); if (p.c && p.bl.length > 1) for (let nz = Math.min(zz, Math.floor(m / p.c)), q = 0; nz > 0 && q < 2; q++, nz = nz > 1 ? 1 : 0) test(0, 0, nz, p) }
+            const ax = Math.floor(r[2] / o.l), ay = Math.floor(r[3] / o.w); if (!ax || !ay) continue;
+            const zs = new Set([Math.min(zz, m), 1]); if (zz > 2) zs.add(1 + Math.floor(R() * Math.min(zz, m)));
+            for (const nz of zs) { const col = Math.floor(m / nz); let nx = Math.min(ax, col), ny = Math.min(ay, Math.floor(col / nx)); test(nx, ny, nz); ny = Math.min(ay, col); nx = Math.min(ax, Math.floor(col / ny)); test(nx, ny, nz); if (ax * ay > 1) test(1, Math.min(ay, col), nz), test(Math.min(ax, col), 1, nz), test(1, 1, nz) } } }
+        if (!best) break;
+        for (const q of best.bs) put(best.t, q.o, q.x, q.y, z, q.nx, q.ny, best.nz);
+      } }
+    return { B, left: n, vol, g, top, n: left.reduce((a, b, i) => a + b - n[i], 0) } }
+
+  const params = k => { const r = R, j = k > 0; return { vol: 1, area: j ? r() * 3 : 1, big: j ? r() * 4 : 1, one: j ? r() * 6 : 1, tall: j ? r() * 1.5 : .5, edge: 1 + (j ? r() * .5 : .15), frag: .5 + r() * .5, dense: opt.heavy ? r() * .6 : r() * .1, noise: j ? r() * .35 : 0, tw: T.map(() => j ? .5 + r() : 1) } };
+  const better = (a, b) => !b || (a.vol !== b.vol ? a.vol > b.vol : a.top !== b.top ? a.top < b.top : a.B.length < b.B.length);
+  const now = opt.now || (() => Date.now());
+  const done = f => f.left.every(x => !x);
+
+  function plan(C, ms, tick) { // all the boxes in containers of one kind
+    const all = T.map(t => t.n), vol = T.reduce((s, t) => s + t.v * t.n, 0), g = T.reduce((s, t) => s + t.g * t.n, 0);
+    const low = Math.max(1, Math.ceil(vol / (C.l * C.w * C.h) - 1e-9), C.g ? Math.ceil(g / C.g - 1e-9) : 1), t0 = now(); let best = null, k = 0;
+    const bad = T.filter(t => t.n && !(t.o.some(o => o.l <= C.l && o.w <= C.w && o.h <= C.h) && (!C.g || t.g <= C.g))).map(t => t.i); if (bad.length) return { bad };
+    const val = p => p.length - p[p.length - 1].vol / (C.l * C.w * C.h) * 0 + p[p.length - 1].vol / 1e13;
+    const all1 = (share, forced) => { let n = all.slice(), out = []; const te = now();
+      while (n.some(x => x)) { let f = null, q = 0, t1 = now(); do { const a = fill(C, n, params(forced && !q ? 1 : q ? 1 : k)); q++; k++; if (better(a, f)) f = a; if (done(f) && !share) break } while (now() - t1 < share); if (!f.n) return null; out.push(f); n = f.left; if (out.length > 400) return null; if (best && out.length > best.length) return null }
+      return out };
+    const take = p => { if (p && (!best || val(p) < val(best))) best = p };
+    take(all1(0)); tick && tick(.1);
+    if (best && best.length > 1 && best.length > low) take(all1(ms * .5 / best.length)); tick && tick(.5);
+    while (now() - t0 < ms && best.length > low) { take(all1(0, 1)); tick && tick(Math.min(.95, (now() - t0) / ms)) }
+    // the last one as low as possible
+    if (best.length) { const L = best[best.length - 1], n = L.left.map((x, i) => (best.length > 1 ? best[best.length - 2].left[i] : all[i])); let f = L; const t1 = now(); while (now() - t1 < ms * .25) { const a = fill(C, n, params(1)); if (done(a) && (a.top < f.top || (a.top === f.top && a.B.length < f.B.length))) f = a } best[best.length - 1] = f }
+    return { list: best.map(f => ({ ...f, c: C })), low } }
+
+  function swap(p, S, ms) { // put a pallet's goods on the small one when they fit
+    let any = 0; const share = ms / p.list.length;
+    const list = p.list.map(f => { if (f.vol > S.l * S.w * S.h || (S.g && f.g > S.g)) return f; const n = T.map((t, i) => f.B.reduce((s, b) => s + (b.t === i ? b.nx * b.ny * b.nz : 0), 0)); const t0 = now(); let k = 0; do { const a = fill(S, n, params(k++)); if (done(a)) { any = 1; return { ...a, c: S } } } while (now() - t0 < share); return f });
+    return any ? { list, low: p.low } : null }
+  return { plan, swap, fill, params, T }
+}
+
+function makeView(cv) {
+  const gl = cv.getContext('webgl', { antialias: true, preserveDrawingBuffer: true }); if (!gl) return null;
+  gl.getExtension('OES_standard_derivatives');
+  const sh = (t, s) => { const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(x)); return x };
+  const p = gl.createProgram();
+  gl.attachShader(p, sh(gl.VERTEX_SHADER, `attribute vec3 a,n,c;attribute vec4 u;attribute vec2 k;uniform mat4 m;varying vec3 C,N;varying vec4 U;varying vec2 K;void main(){C=c;N=n;U=u;K=k;gl_Position=m*vec4(a,1.);}`));
+  gl.attachShader(p, sh(gl.FRAGMENT_SHADER, `#extension GL_OES_standard_derivatives : enable
+precision highp float;varying vec3 C,N;varying vec4 U;varying vec2 K;uniform sampler2D t;
+void main(){float s=N.z>.5?1.:N.z<-.5?.6:abs(N.y)>.5?.86:.74;vec3 c=C*s;vec2 q=U.xy*U.zw;vec2 d=min(q,U.zw-q);vec2 w=fwidth(q);
+if(K.x>=0.){float z=min(min(U.z,U.w)*.62,16.);vec2 g=(q-U.zw*.5)/z+.5;if(g.x>0.&&g.x<1.&&g.y>0.&&g.y<1.){float a=texture2D(t,vec2((K.x+g.x)/16.,g.y)).a;c=mix(c,vec3(.08,.13,.24),a*.82);}}
+float l=K.y>.5?2.1:1.;float e=min(d.x/w.x,d.y/w.y);c=mix((K.x<-1.5?vec3(.52,.57,.65):vec3(.08,.13,.24)),c,smoothstep(l-.6,l+.6,e));gl_FragColor=vec4(c,1.);}`));
+  gl.linkProgram(p); gl.useProgram(p);
+  const tx = document.createElement('canvas'); tx.width = 2048; tx.height = 128; const x = tx.getContext('2d'); x.font = 'bold 104px Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; for (let i = 0; i < 16; i++) x.fillText('ABCDEFGHIJKLMNOP'[i], i * 128 + 64, 68);
+  gl.bindTexture(gl.TEXTURE_2D, gl.createTexture()); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, 1); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, tx); gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); let o = 0; for (const [n, s] of [['a', 3], ['n', 3], ['c', 3], ['u', 4], ['k', 2]]) { const l = gl.getAttribLocation(p, n); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, s, gl.FLOAT, false, 60, o); o += s * 4 }
+  gl.enable(gl.DEPTH_TEST); gl.enable(gl.CULL_FACE); gl.frontFace(gl.CCW);
+  const F = [[2, 0, 1, 1], [2, 0, 1, 0], [0, 1, 2, 1], [0, 1, 2, 0], [1, 2, 0, 1], [1, 2, 0, 0]];
+  let nv = 0, V = { a: -.75, e: .5, z: 1 }, size = [120, 80, 95], req = 0;
+  // boxes: [x,y,z,l,w,h,[r,g,b],letter,strong]
+  function set(list, C) { size = C; const d = new Float32Array(list.length * 36 * 15); let i = 0;
+    for (const b of list) for (const [ax, p1, p2, pos] of F) { const n = [0, 0, 0]; n[ax] = pos ? 1 : -1; let U = p1, W = p2, fl = false;
+      // letters upright: vertical direction is z on the sides
+      if (W !== 2 && U === 2) { [U, W] = [W, U]; fl = true } const ccw = (pos ? 1 : 0) ^ (fl ? 1 : 0); const mir = ax === 0 ? !pos : ax === 1 ? !!pos : !pos;
+      for (const [s, t] of ccw ? [[0, 0], [1, 0], [1, 1], [0, 0], [1, 1], [0, 1]] : [[0, 0], [1, 1], [1, 0], [0, 0], [0, 1], [1, 1]]) { const v = [b[0], b[1], b[2]]; if (pos) v[ax] += b[3 + ax]; v[U] += s * b[3 + U]; v[W] += t * b[3 + W]; d.set([v[0] - C[0] / 2, v[1] - C[1] / 2, v[2], ...n, ...b[6], mir ? 1 - s : s, t, b[3 + U], b[3 + W], b[7], b[8] ? 1 : 0], i); i += 15 } }
+    gl.bufferData(gl.ARRAY_BUFFER, d, gl.DYNAMIC_DRAW); nv = i / 15; draw() }
+  function mat(w, h) { const ca = Math.cos(V.a), sa = Math.sin(V.a), ce = Math.cos(V.e), se = Math.sin(V.e), r = Math.hypot(...size) / 2, f = 1 / Math.tan(.3), as = w / h, D = r * f * 1.12 / V.z / Math.min(1, as * 1.02) , cz = size[2] / 2;
+    // camera at angle a around, e above
+    const rt = [-sa, ca, 0], up = [-ca * se, -sa * se, ce], bk = [ca * ce, sa * ce, se], n = Math.max(1, D - r * 1.6), g = D + r * 1.6;
+    const vm = [rt, up, bk].map(q => [...q, -q[2] * cz]); vm[2][3] -= D; const P = [[f / as, 0, 0, 0], [0, f, 0, 0], [0, 0, (g + n) / (n - g), 2 * g * n / (n - g)], [0, 0, -1, 0]], m = [];
+    for (let c = 0; c < 4; c++) for (let q = 0; q < 4; q++) m.push(P[q].reduce((s, y, k) => s + y * (k < 3 ? vm[k][c] : c === 3 ? 1 : 0), 0)); return m }
+  function paint(W, H) { if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H } gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(16640); gl.uniformMatrix4fv(gl.getUniformLocation(p, 'm'), false, mat(W, H)); if (nv) gl.drawArrays(gl.TRIANGLES, 0, nv) }
+  function now() { req = 0; const q = Math.min(2, devicePixelRatio || 1); if (cv.clientWidth) paint(Math.round(cv.clientWidth * q), Math.round(cv.clientHeight * q)) }
+  function draw() { if (!req) req = requestAnimationFrame(now) }
+  const pt = new Map(); let pd = 0;
+  cv.addEventListener('pointerdown', e => { pt.set(e.pointerId, [e.clientX, e.clientY]); cv.setPointerCapture(e.pointerId) });
+  cv.addEventListener('pointermove', e => { const q = pt.get(e.pointerId); if (!q) return; if (pt.size === 1) { V.a -= (e.clientX - q[0]) * .009; V.e = Math.max(-.3, Math.min(1.56, V.e + (e.clientY - q[1]) * .009)) } pt.set(e.pointerId, [e.clientX, e.clientY]); if (pt.size === 2) { const [a, b] = [...pt.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pd) zoom(d / pd); pd = d } draw() });
+  for (const n of ['pointerup', 'pointercancel']) cv.addEventListener(n, e => { pt.delete(e.pointerId); pd = 0 });
+  cv.addEventListener('keydown', e => { const k = { ArrowLeft: [-.12, 0], ArrowRight: [.12, 0], ArrowUp: [0, .1], ArrowDown: [0, -.1] }[e.key]; if (!k) return; e.preventDefault(); V.a += k[0]; V.e = Math.max(-.3, Math.min(1.56, V.e + k[1])); draw() });
+  const zoom = f => { V.z = Math.max(.5, Math.min(4, V.z * f)); draw() }; new ResizeObserver(draw).observe(cv);
+  const look = k => { [V.a, V.e] = { c: [-.95, .5], b: [2.2, .5], f: [-Math.PI / 2, .06], s: [0, .06], t: [-Math.PI / 2, 1.56] }[k]; V.z = 1; draw() }; look('c');
+  const picture = (W, H, white) => { paint(W, H); const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); if (white) { g.fillStyle = '#fff'; g.fillRect(0, 0, W, H) } g.drawImage(cv, 0, 0); draw(); return c.toDataURL('image/png') };
+  return { set, look, zoom, picture, V, draw } }
+
+const $ = i => document.getElementById(i), COL = ['#F2B84B', '#5CC8A4', '#7FB2F0', '#F08A7B', '#C3A3EC', '#B9D35A', '#F3A3CF', '#5FCBDD', '#D9B08C', '#A9B4C4', '#FFD98A', '#8FE0B0', '#9AA5F5', '#E5C1B5', '#C9D6DF', '#E0A84B'];
+const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255), esc = s => String(s).replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'), AB = 'ABCDEFGHIJKLMNOP';
+const num = s => { s = String(s).trim().replace(/\s/g, ''); if (/,\d{1,2}$/.test(s) && !/\..*,/.test(s) || /^\d+,\d+$/.test(s)) s = s.replace(',', '.'); else s = s.replace(/,/g, ''); return s === '' ? 0 : +s }, f1 = (x, d = 1) => (+x.toFixed(d)).toLocaleString('en-GB'), pl = (n, w) => f1(n, 0) + ' ' + w + (n === 1 ? '' : 's');
+const EX = [['Box S', 18, 14, 9, 1, 60, 0, 0], ['Box M', 28, 19, 12, 3.4, 90, 0, 0], ['Box L', 40, 30, 20, 5, 28, 0, 0], ['Box XL, long', 58, 20, 18, 3.6, 8, 0, 0], ['Box U, glass', 25, 25, 35, 2.7, 6, 1, 1]];
+const PRE = { eu: ['European pallet and half pallet', 0, [['Pallet, 95 cm', 120, 80, 95, 14.4, 700, 78, 1], ['Half height, 55 cm', 120, 80, 55, 14.4, 400, 52, 1]]], tall: ['Tall European pallet', 0, [['Pallet, 180 cm', 120, 80, 180, 14.4, 1000, 0, 1]]], ind: ['Industrial pallet 120 × 100', 0, [['Pallet 120 × 100', 120, 100, 120, 14.4, 1000, 0, 1]]], cs: ['Shipping case', 1, [['Case 60 × 40', 59, 39, 38, .5, 30, 2.1, 1]]] };
+let rows = EX.map(r => r.slice()), kind = 'eu', con = PRE.eu[2].map(r => r.slice()), isCase = 0, plans = [], cur = 0, tab = 0, step = 0, types = [], timer = 0, wk = null;
+const KEY = 'pallet3d'; try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.rows.length && PRE[s.kind]) ({ rows, kind, con } = s), isCase = PRE[kind][1], $('hv').checked = s.hv } catch (e) { }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify({ rows, kind, con, hv: $('hv').checked })) } catch (e) { } };
+const HB = ['Name', 'Length', 'Width', 'Height', 'Full box, kg', 'How many', 'Keep upright', 'Nothing on top'];
+function table() {
+  $('tb').tBodies[0].innerHTML = rows.map((r, i) => `<tr><td class="k" style="background:${COL[i]}">${AB[i]}</td>${r.map((v, j) => j > 5 ? `<td class="c"><input type="checkbox" data-r="${i}" data-c="${j}" ${v ? 'checked' : ''} aria-label="${HB[j]}, box ${AB[i]}"></td>` : `<td class="${j ? 'n' : ''}"><input ${j ? 'inputmode="decimal"' : ''} data-r="${i}" data-c="${j}" value="${esc(v)}" aria-label="${HB[j]}, box ${AB[i]}"></td>`).join('')}<td class="x"><button type="button" data-d="${i}" aria-label="Remove box ${AB[i]}">✕</button></td></tr>`).join('');
+  $('add').disabled = rows.length >= 16;
+  const h = isCase ? ['Use it', 'Name', 'Inside length, cm', 'Inside width, cm', 'Inside height, cm', 'Wall, cm', 'Most weight, kg', 'Cost of one'] : ['Use it', 'Name', 'Length, cm', 'Width, cm', 'Total height, cm', 'Wood, cm', 'Most weight, kg', 'Cost of one'];
+  $('tc').tHead.rows[0].innerHTML = h.map(x => `<th>${x}</th>`).join('');
+  $('tc').tBodies[0].innerHTML = con.map((r, i) => `<tr><td class="c"><input type="checkbox" data-r="${i}" data-c="7" ${r[7] ? 'checked' : ''} aria-label="Use ${esc(r[0])}"></td>${r.slice(0, 7).map((v, j) => `<td class="${j ? 'n' : ''}"><input ${j ? 'inputmode="decimal"' : ''} data-r="${i}" data-c="${j}" value="${esc(v)}" aria-label="${h[j + 1]}, ${esc(r[0])}"></td>`).join('')}</tr>`).join('');
+  $('pre').innerHTML = Object.entries(PRE).map(([k, v]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="${k === kind}">${v[0]}</button>`).join('') }
+for (const [id, A] of [['tb', () => rows], ['tc', () => con]]) $(id).addEventListener('input', e => { const t = e.target, r = A()[+t.dataset.r]; r[+t.dataset.c] = t.type === 'checkbox' ? +t.checked : t.value; t.parentNode.classList.remove('bad'); save() });
+$('tb').addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (b) { rows.splice(+b.dataset.d, 1); if (!rows.length) rows.push(['', '', '', '', '', '', 0, 0]); table(); save() } });
+$('add').onclick = () => { rows.push(['', '', '', '', '', '', 0, 0]); table(); save(); $('tb').querySelector('tbody tr:last-child input').focus() };
+$('clr').onclick = () => { rows = [['', '', '', '', '', '', 0, 0]]; table(); save(); $('res').hidden = true; say('') };
+$('exa').onclick = () => { rows = EX.map(r => r.slice()); table(); save(); run() };
+$('pre').onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; kind = b.dataset.k; con = PRE[kind][2].map(r => r.slice()); isCase = PRE[kind][1]; table(); save() };
+$('hv').onchange = save; $('pst').onclick = () => $('dl').showModal(); $('cls').onclick = () => $('dl').close();
+$('use').onclick = () => { const n = $('ta').value.split(/\r?\n/).map(l => l.split(l.includes('\t') ? '\t' : ';')).filter(c => c.length >= 6 && num(c[1]) > 0 && num(c[2]) > 0 && num(c[3]) > 0).map(c => [c[0].trim(), num(c[1]), num(c[2]), num(c[3]), num(c[4]) || 0, Math.round(num(c[5])) || 0, 0, 0]); if (!n.length) { $('ta').value = ''; $('ta').placeholder = 'No line with a size was found. Copy six columns: name, length, width, height, kg, how many.'; return } rows = n.slice(0, 16); table(); save(); $('dl').close(); say(n.length > 16 ? 'Only the first 16 kinds of box were taken: that is the most this page can draw.' : pl(n.length, 'kind') + ' of box taken.') };
+const say = (t, e) => { $('msg').textContent = t; $('msg').className = e ? 'err' : '' };
+
+const WORK = 'onmessage=e=>{const{types,cons,heavy,ms}=e.data,s=makeSolver(types,{heavy}),out=[],n=cons.length;let bad=[];cons.forEach((c,i)=>{const p=s.plan(c,ms,x=>postMessage({p:(i+x)/n}));if(p.bad){bad.push(p.bad)}else out.push({k:[i],...p})});if(n>1&&out.length&&out[0].k[0]===0&&out[0].list){const w=s.swap(out[0],cons[1],ms/3);if(w)out.push({k:[0,1],...w})}postMessage({out,bad})}';
+function run(quick) {
+  document.querySelectorAll('td.bad').forEach(t => t.classList.remove('bad')); const bad = (id, r, c) => { const x = $(id).querySelector(`input[data-r="${r}"][data-c="${c}"]`); x.parentNode.classList.add('bad'); return x };
+  const use = [], T = []; let first = null;
+  rows.forEach((r, i) => { if (!r.slice(1, 6).some(x => num(x))) return; for (const c of [1, 2, 3, 5]) if (!(num(r[c]) > 0)) first = first || bad('tb', i, c); if (isNaN(num(r[4])) || num(r[4]) < 0) first = first || bad('tb', i, 4); use.push(i); T.push({ l: Math.round(num(r[1]) * 10), w: Math.round(num(r[2]) * 10), h: Math.round(num(r[3]) * 10), g: Math.round(num(r[4]) * 1000), n: Math.round(num(r[5])), up: !!r[6], top: !!r[7], name: String(r[0]).trim() || 'Box ' + AB[i], id: i }) });
+  const cs = con.filter(r => r[7]); con.forEach((r, i) => { if (r[7]) for (const c of [1, 2, 3]) if (!(num(r[c]) > 0)) first = first || bad('tc', i, c) });
+  if (first) { say('Look at the red cells: they need a number above zero.', 1); first.focus(); return } if (!T.length) { say('Write at least one box with its size and how many.', 1); return } if (!cs.length) { say(isCase ? 'Tick “Use it” for the case.' : 'Tick “Use it” for at least one pallet.', 1); return }
+  const tot = T.reduce((s, t) => s + t.n, 0); if (tot > 5000) { say('That is ' + f1(tot, 0) + ' boxes. The most for this page is 5,000.', 1); return }
+  const cons = cs.map(r => ({ name: String(r[0]), l: Math.round(num(r[1]) * 10), w: Math.round(num(r[2]) * 10), h: Math.round((num(r[3]) - (isCase ? 0 : num(r[4]))) * 10), wood: num(r[4]) || 0, g: Math.round(num(r[5]) * 1000) || 0, cost: num(r[6]) || 0, isCase, H: num(r[3]) }));
+  if (cons.some(c => c.h <= 0)) { say('The wood is as high as the pallet. Check the total height.', 1); return }
+  $('go').disabled = true; $('pg').hidden = false; $('pg').value = 0; say('Trying different ways…'); if (wk) wk.terminate();
+  wk = new Worker(URL.createObjectURL(new Blob([makeSolver.toString() + ';' + WORK], { type: 'text/javascript' })));
+  const end = () => { $('go').disabled = false; $('pg').hidden = true; wk.terminate(); wk = null };
+  wk.onerror = () => { end(); say('Something went wrong in the calculation. Check the sizes and try again.', 1) };
+  wk.onmessage = e => { const d = e.data; if (d.p != null) { $('pg').value = d.p; return } end();
+    if (!d.out.length) { const n = [...new Set(d.bad.flat())].map(i => T[i].name); say((n.length === 1 ? '“' + n[0] + '” does not fit' : n.map(x => '“' + x + '”').join(', ') + ' do not fit') + ' in any position, or weighs too much. Check its size or choose a bigger pallet.', 1); return }
+    types = T; plans = d.out.map(p => ({ ...p, cost: p.list.reduce((s, f) => s + f.c.cost, 0) })); const pay = plans.every(p => p.list.every(f => f.c.cost > 0));
+    plans.sort((a, b) => (pay ? a.cost - b.cost : 0) || a.list.length - b.list.length || a.list.reduce((s, f) => s + f.c.h, 0) - b.list.reduce((s, f) => s + f.c.h, 0)); plans.pay = pay; say(''); $('res').hidden = false; show(0); if (!quick) $('res').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) };
+  wk.postMessage({ types: T, cons, heavy: $('hv').checked, ms: quick ? 1200 : 2500 }) }
+$('go').onclick = () => run();
+
+const word = () => isC() ? 'case' : 'pallet', isC = () => plans[cur].list[0].c.isCase, cnt = f => f.B.reduce((s, b) => s + b.nx * b.ny * b.nz, 0);
+const mix = p => { const m = {}; p.list.forEach(f => m[f.c.name] = (m[f.c.name] || 0) + 1); return Object.entries(m).map(([k, v]) => v + ' × ' + k).join(' + ') };
+function show(i) { cur = i; tab = 0; const p = plans[i], n = p.list.length, w = word(), one = p.list.every(f => f.c.name === p.list[0].c.name);
+  const vol = p.list.reduce((s, f) => s + f.vol, 0), room = p.list.reduce((s, f) => s + f.c.l * f.c.w * f.c.h, 0), kg = p.list.reduce((s, f) => s + f.g, 0) / 1000;
+  $('good').innerHTML = `<b>${esc(mix(p))}</b> for ${f1(p.list.reduce((s, f) => s + cnt(f), 0), 0)} boxes. ` + (one && n === p.low ? `You cannot do it with fewer of this ${w}: the ${p.list[0].c.g && Math.ceil(p.list.reduce((s, f) => s + f.g, 0) / p.list[0].c.g) === n && Math.ceil(vol / (p.list[0].c.l * p.list[0].c.w * p.list[0].c.h)) < n ? 'weight' : 'volume'} alone needs ${n}.` : one ? `By volume and weight alone the minimum would be ${p.low}, but boxes leave gaps. This is the best it found.` : `The smaller ${w} is used where the boxes fit in it.`);
+  $('cw').hidden = plans.length < 2; $('cmp').innerHTML = '<tr><th>Ways to send it</th><th>' + (isC() ? 'Cases' : 'Pallets') + '</th><th>Space used</th>' + (plans.pay ? '<th>Cost</th>' : '') + '</tr>' + plans.map((q, j) => `<tr class="${j === i ? 'on' : ''}"><td>${j === i ? `<b>${esc(mix(q))}</b>` : `<button type="button" data-p="${j}">${esc(mix(q))}</button>`}</td><td>${q.list.length}</td><td>${f1(q.list.reduce((s, f) => s + f.vol, 0) / q.list.reduce((s, f) => s + f.c.l * f.c.w * f.c.h, 0) * 100, 0)}%</td>${plans.pay ? `<td>${f1(q.cost, 2)}</td>` : ''}</tr>`).join('');
+  $('tabs').innerHTML = p.list.map((f, j) => `<button type="button" class="chip" data-t="${j}" aria-pressed="false">${isC() ? 'Case' : 'Pallet'} ${j + 1} · ${cnt(f)} boxes</button>`).join(''); $('onp').hidden = !isC(); pal(0) }
+$('cmp').onclick = e => { const b = e.target.closest('[data-p]'); if (b) show(+b.dataset.p) };
+$('tabs').onclick = e => { const b = e.target.closest('[data-t]'); if (b) pal(+b.dataset.t) };
+const pose = b => { const t = types[b.t]; return t.l === t.w && t.w === t.h ? '' : ['standing', 'on its long side', 'on its short side'][b.pose] };
+const top2 = (f, k) => { const C = f.c, b = f.B[k]; let s = `<svg viewBox="-10 -10 ${C.l + 20} ${C.w + 20}" width="78" aria-hidden="true"><rect width="${C.l}" height="${C.w}" fill="#fff" stroke="#566176" stroke-width="14"/>`; f.B.slice(0, k + 1).forEach((q, i) => { if (i < k && q.z + q.nz * q.h <= b.z) return; for (let x = 0; x < q.nx; x++) for (let y = 0; y < q.ny; y++) s += `<rect x="${q.x + x * q.l}" y="${C.w - q.y - (y + 1) * q.w}" width="${q.l}" height="${q.w}" fill="${i === k ? COL[types[q.t].id] : '#E3E7ED'}" stroke="${i === k ? '#14213D' : '#B4BDCA'}" stroke-width="8"/>` }); return s + '</svg>' };
+const line = b => { const t = types[b.t], c = b.nx * b.ny * b.nz; return { c, a: `${c} × ${t.name}`, b: [pose(b), c > 1 ? `${b.nx} along, ${b.ny} across, ${b.nz} high` : ''].filter(Boolean).join(' · '), c2: `Starts ${f1(b.x / 10)} cm from the left and ${f1(b.y / 10)} cm from the front` } };
+const hgt = (f, b) => b.z / 10 + (f.c.isCase ? 0 : f.c.wood);
+function pal(j) { stop(); tab = j; const f = plans[cur].list[j], C = f.c; [...$('tabs').children].forEach((b, i) => b.setAttribute('aria-pressed', i === j));
+  let sx = 0, sy = 0, m = 0; f.B.forEach(b => { const c = b.nx * b.ny * b.nz * (types[b.t].g || 1); m += c; sx += c * (b.x + b.nx * b.l / 2); sy += c * (b.y + b.ny * b.w / 2) }); const off = Math.hypot(sx / m - C.l / 2, sy / m - C.w / 2) / 10, kg = f.g / 1000;
+  $('nums').innerHTML = [[f1(f.vol / (C.l * C.w * C.h) * 100, 0) + '%', 'of the space used'], [f1(f.top / 10 + (C.isCase ? 0 : C.wood)) + ' cm', C.isCase ? 'filled height' : 'high, with the wood'], [f1(kg) + ' kg', C.g ? 'of goods, of ' + f1(C.g / 1000) + ' allowed' : 'of goods'], [f1(off) + ' cm', off > Math.min(C.l, C.w) / 100 ? 'weight away from the centre: careful' : 'weight away from the centre']].map(x => `<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+  const u = [...new Set(f.B.map(b => b.t))].sort((a, b) => a - b); $('lg').innerHTML = u.map(t => `<li><span class="sw" style="background:${COL[types[t].id]}">${AB[types[t].id]}</span>${esc(types[t].name)}, ${f1(f.B.reduce((s, b) => s + (b.t === t ? b.nx * b.ny * b.nz : 0), 0), 0)}</li>`).join('');
+  let z = -1; $('st').innerHTML = f.B.map((b, i) => { const l = line(b), h = z !== b.z ? `<li class="up">${b.z ? 'At ' + f1(hgt(f, b)) + ' cm high' : C.isCase ? 'On the bottom of the case' : 'On the wood of the pallet'}</li>` : ''; z = b.z; return h + `<li><button type="button" data-s="${i + 1}">${top2(f, i)}<span><b>${i + 1}. ${esc(l.a)}</b><small>${l.b}</small><small>${l.c2}</small></span></button></li>` }).join('');
+  $('sl').max = f.B.length; go(f.B.length) }
+const view = makeView($('gl')); if (!view) { $('gl').hidden = true; $('nogl').hidden = false }
+function wood(C) { const L = C.l / 10, W = C.w / 10, H = C.wood, c = [.82, .68, .48], d = [.72, .57, .38], o = []; if (C.isCase) { const w = C.wood || .5, k = [.80, .68, .52]; o.push([-w, -w, -w, L + 2 * w, W + 2 * w, w, k, -1, 0]); return o } if (H < 4) { if (H > 0) o.push([0, 0, 0, L, W, H, c, -1, 0]); return o }
+  const t = H * .15, b = W * .18, g = (W - 5 * W * .16) / 4; for (let i = 0; i < 5; i++) o.push([0, i * (W * .16 + g), H - t, L, W * .16, t, c, -1, 0]); for (const x of [0, L / 2 - 7, L - 14]) { o.push([x, 0, H - 2 * t, 14, W, t, d, -1, 0]); for (const y of [0, W / 2 - b / 2, W - b]) o.push([x, y, t, 14, b, H - 3 * t, d, -1, 0]) } for (const y of [0, W / 2 - b / 2, W - b]) o.push([0, y, 0, L, b, t, c, -1, 0]); return o }
+function scene(f, s, hl) { const C = f.c, base = C.isCase ? 0 : C.wood, o = wood(C), H = base + C.h / 10, L = C.l / 10, W = C.w / 10, q = .5, g = [.6, .65, .72];
+  // thin frame: the limit of the pallet or the case
+  for (const x of [-q, L]) for (const y of [-q, W]) o.push([x, y, base, q, q, H - base, g, -2, 0]); for (const y of [-q, W]) o.push([-q, y, H, L + 2 * q, q, q, g, -2, 0]); for (const x of [-q, L]) o.push([x, 0, H, q, W, q, g, -2, 0]);
+  f.B.slice(0, s).forEach((b, i) => { const on = i === s - 1 && (hl || s < f.B.length), k = rgb(COL[types[b.t].id]), c = (hl || s < f.B.length) && !on ? k.map(v => v * .45 + .5) : k; for (let x = 0; x < b.nx; x++) for (let y = 0; y < b.ny; y++) for (let z = 0; z < b.nz; z++) o.push([(b.x + x * b.l) / 10, (b.y + y * b.w) / 10, base + (b.z + z * b.h) / 10, b.l / 10, b.w / 10, b.h / 10, c, types[b.t].id, on]) }); view.set(o, [L, W, H]) }
+function go(s, hl) { const f = plans[cur].list[tab]; step = Math.max(0, Math.min(f.B.length, s)); $('sl').value = step; $('sll').textContent = step ? `Step ${step} of ${f.B.length}: ${line(f.B[step - 1]).a}` : isC() ? 'Empty case' : 'Empty pallet'; $('st').querySelectorAll('button').forEach(b => { const on = +b.dataset.s === step && (hl || step < f.B.length) || (timer && +b.dataset.s === step); b.setAttribute('aria-current', on); if (on) { const L = $('st'), t = b.offsetTop - L.offsetTop; if (t < L.scrollTop || t + b.offsetHeight > L.scrollTop + L.clientHeight) L.scrollTop = t - 40 } }); if (view) scene(f, step, hl) }
+const stop = () => { clearInterval(timer); timer = 0; $('play').textContent = 'Play' };
+$('play').onclick = () => { if (timer) return stop(); const n = plans[cur].list[tab].B.length; if (step >= n) go(0); $('play').textContent = 'Pause'; timer = setInterval(() => { go(step + 1); if (step >= n) stop() }, 900) };
+$('sl').oninput = e => { stop(); go(+e.target.value) }; $('prev').onclick = () => { stop(); go(step - 1) }; $('next').onclick = () => { stop(); go(step + 1) };
+$('st').onclick = e => { const b = e.target.closest('[data-s]'); if (b) { stop(); go(+b.dataset.s, 1) } };
+document.querySelector('.vb').onclick = e => { const b = e.target.closest('button'); if (!b || !view) return; b.dataset.v ? view.look(b.dataset.v) : view.zoom(+b.dataset.z) };
+$('img').onclick = () => { if (!view) return; const a = document.createElement('a'); a.href = view.picture(1600, 1200, 1); a.download = `${word()}_${tab + 1}.png`; a.click() };
+$('cpy').onclick = async () => { const o = [['Pallet or case', 'Step', 'Box', 'How many', 'Position', 'Along', 'Across', 'High', 'From the left, cm', 'From the front, cm', 'Height, cm']]; plans[cur].list.forEach((f, j) => f.B.forEach((b, i) => o.push([j + 1, i + 1, types[b.t].name, b.nx * b.ny * b.nz, pose(b), b.nx, b.ny, b.nz, b.x / 10, b.y / 10, +hgt(f, b).toFixed(1)]))); const t = o.map(r => r.join('\t')).join('\n'); try { await navigator.clipboard.writeText(t); $('cpy').textContent = 'Copied: paste it in Excel' } catch (e) { $('ta').value = t; $('dl').showModal(); $('ta').select() } setTimeout(() => $('cpy').textContent = 'Copy the steps for Excel', 2500) };
+$('prn').onclick = () => { const p = plans[cur], sv = [tab, step]; $('pr').innerHTML = p.list.map((f, j) => { let im = ''; if (view) { scene(f, f.B.length); im = `<img alt="" src="${view.picture(1200, 800, 1)}">` } return `<div class="pg"><h2>${isC() ? 'Case' : 'Pallet'} ${j + 1} of ${p.list.length}: ${esc(f.c.name)}</h2><p>${cnt(f)} boxes, ${f1(f.g / 1000)} kg of goods, ${f1(f.top / 10 + (f.c.isCase ? 0 : f.c.wood))} cm high</p>${im}<table><tr><th>Step</th><th>From above</th><th>Boxes</th><th>Position</th><th>Where</th><th>Height, cm</th></tr>${f.B.map((b, i) => { const l = line(b); return `<tr><td>${i + 1}</td><td>${top2(f, i)}</td><td>${AB[types[b.t].id]}: ${esc(l.a)}</td><td>${l.b}</td><td>${l.c2}</td><td>${f1(hgt(f, b))}</td></tr>` }).join('')}</table></div>` }).join(''); if (view) scene(p.list[sv[0]], sv[1]); setTimeout(() => print(), 60) };
+$('onp').onclick = () => { const p = plans[cur], c = p.list[0].c, w = 2 * c.wood; const r = [c.name + ', full', f1x(c.l / 10 + w), f1x(c.w / 10 + w), f1x(c.h / 10 + w), +(Math.max(...p.list.map(f => f.g)) / 1000).toFixed(1), p.list.length, 1, 0]; rows = [r]; kind = 'eu'; con = PRE.eu[2].map(r => r.slice()); isCase = 0; table(); save(); run() };
+const f1x = x => +x.toFixed(1); table(); run(1);
+
+</script></body></html>
