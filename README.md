@@ -101,10 +101,11 @@ Work in short sprints, then close the project well.
 
 
 
+
 <!-- business -->
 ## Business analysis templates
 
-**77 Excel files to analyse sales, customers, prices, stock, logistics, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
+**78 Excel files to analyse sales, customers, prices, stock, logistics, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
 
 **[See them on the website](https://sladela.github.io/project-management-templates/business.html)**
 
@@ -184,6 +185,7 @@ What to order, how much and when, so that you do not run out.
 | <a href="images/b_Stock_for_Packs.png"><img src="images/b_Stock_for_Packs.png" width="220" alt="Stock for Packs"></a> | **[Stock for Packs](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Stock_for_Packs.xlsx)** | Can you build the packs of the month, when the same piece goes in several packs? |
 | <a href="images/b_Stock_Forecast.png"><img src="images/b_Stock_Forecast.png" width="220" alt="Stock Forecast"></a> | **[Stock Forecast](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Stock_Forecast.xlsx)** | One item, twelve months: will you run out, and when? |
 | <a href="images/b_Slow_Stock_Report.png"><img src="images/b_Slow_Stock_Report.png" width="220" alt="Slow Stock Report"></a> | **[Slow Stock Report](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Slow_Stock_Report.xlsx)** | Which stock does not move and how much money sleeps in it. |
+| <a href="images/b_Available_Stock_and_Buildable_Units.png"><img src="images/b_Available_Stock_and_Buildable_Units.png" width="220" alt="Available Stock and Buildable Units"></a> | **[Available Stock and Buildable Units](https://github.com/Sladela/project-management-templates/raw/main/business/stock/Available_Stock_and_Buildable_Units.xlsx)** | Can you promise this order? Finished stock, plus the units you can build with the parts that you have. |
 
 ### Logistics
 
