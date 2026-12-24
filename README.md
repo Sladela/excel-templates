@@ -1,6 +1,6 @@
 # Project Management Templates
 
-**47 free Excel templates for projects, plus one workbook that joins the main ones.** They have charts, key numbers and colours, and no macros. There are also [57 templates to analyse a business](#business-analysis-templates).
+**47 free Excel templates for projects, plus one workbook that joins the main ones.** They have charts, key numbers and colours, and no macros. There are also [80 templates to analyse a business](#business-analysis-templates).
 
 **[Search and download on the website](https://sladela.github.io/project-management-templates/)**
 
@@ -103,10 +103,11 @@ Work in short sprints, then close the project well.
 
 
 
+
 <!-- business -->
 ## Business analysis templates
 
-**79 Excel files to analyse sales, customers, prices, stock, logistics, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
+**80 Excel files to analyse sales, customers, prices, stock, logistics, licences and money.** Each one answers one question and explains what the result means when it goes up or down.
 
 **[See them on the website](https://sladela.github.io/project-management-templates/business.html)**
 
@@ -127,6 +128,7 @@ What you sell, to whom, and why it changes.
 | <a href="images/b_Price_Volume_Mix_Analysis.png"><img src="images/b_Price_Volume_Mix_Analysis.png" width="220" alt="Price Volume Mix Analysis"></a> | **[Price Volume Mix Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Price_Volume_Mix_Analysis.xlsx)** | Why the sales changed: price, quantity, kind of products, new and stopped products. |
 | <a href="images/b_Sales_Funnel.png"><img src="images/b_Sales_Funnel.png" width="220" alt="Sales Funnel"></a> | **[Sales Funnel](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_Funnel.xlsx)** | How many contacts become customers, and in which step you lose them. |
 | <a href="images/b_Win_Loss_Analysis.png"><img src="images/b_Win_Loss_Analysis.png" width="220" alt="Win Loss Analysis"></a> | **[Win Loss Analysis](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Win_Loss_Analysis.xlsx)** | Why you win or lose your offers, and against whom. |
+| <a href="images/b_Sales_by_Customer_Three_Years.png"><img src="images/b_Sales_by_Customer_Three_Years.png" width="220" alt="Sales by Customer Three Years"></a> | **[Sales by Customer Three Years](https://github.com/Sladela/project-management-templates/raw/main/business/sales/Sales_by_Customer_Three_Years.xlsx)** | How much each customer buys: two full years, and this year against the same months of last year. |
 
 ### Customers and products
 
