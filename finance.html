@@ -35,4 +35,4 @@ function run(){const w=q.value.toLowerCase().split(/\s+/).filter(Boolean);let n=
 q.addEventListener('input',run);H.forEach(h=>h.addEventListener('click',()=>{g=h.dataset.g;H.forEach(k=>k.setAttribute('aria-pressed',k===h));run()}));
 const D=document.getElementById('dlg');document.querySelectorAll('.pic').forEach(b=>b.addEventListener('click',()=>{const i=document.getElementById('big');i.src=b.dataset.src;i.alt=b.getAttribute('aria-label').replace('See a large picture of','Picture of');D.showModal();D.scrollTop=0}));
 document.getElementById('x').addEventListener('click',()=>D.close());D.addEventListener('click',e=>{if(e.target===D)D.close()});
-</script></body></html>
+</script><script>window.goatcounter={path:()=>location.pathname}</script><script data-goatcounter="https://opendatatools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
