@@ -351,11 +351,12 @@ Is it worth it, and what happens in a bad year?
 
 ## How to use them
 
-Most files have three sheets:
+Most files have four sheets:
 
 1. **Example** shows the template filled in with invented data.
 2. **Template** is empty. Write in the white cells. Grey cells calculate on their own.
-3. **How to use** explains the steps and the result.
+3. **Data needed** lists the data to get from your sources, with an example and the place to write them.
+4. **How to use** explains the steps and the result.
 
 The large ones come as two files instead: one empty and one with the example.
 
