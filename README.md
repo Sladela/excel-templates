@@ -1,16 +1,16 @@
 # Excel Templates
 
-**136 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
+**146 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
 
 **[Search and download on the website](https://sladela.github.io/excel-templates/)**
 
 | Area | Templates | What it is for |
 |---|---|---|
 | [Project management](#project-management) | 48 | Plan a project, follow it every week and close it well. |
-| [Sales](#sales) | 35 | What you sell, to whom, at what price, and if you will reach the target. |
+| [Sales](#sales) | 42 | What you sell, to whom, at what price, and if you will reach the target. |
 | [Marketing](#marketing) | 10 | Your market, your competitors, your products and your best customers. |
 | [Logistics](#logistics) | 21 | What it costs to send and bring your goods, how to load them and when they arrive. |
-| [Stock](#stock) | 8 | What to order, how much and when, and what you can promise today. |
+| [Stock](#stock) | 11 | What to order, how much and when, and what you can promise today. |
 | [Finance](#finance) | 8 | Profit, cash, investments and customers who pay late. |
 | [KPIs](#kpis) | 6 | 197 key numbers, calculated for you and explained in simple words. |
 
@@ -118,8 +118,11 @@ What you sell, to whom, and why it changes.
 | <a href="https://sladela.github.io/excel-templates/templates/sales-by-customer.html"><img src="images/b_Sales_by_Customer.png" width="180" alt="Sales by Customer"></a> | **[Sales by Customer](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Customer.xlsx)** | How much each customer buys, compared with last year. |
 | <a href="https://sladela.github.io/excel-templates/templates/sales-by-customer-three-years.html"><img src="images/b_Sales_by_Customer_Three_Years.png" width="180" alt="Sales by Customer Three Years"></a> | **[Sales by Customer Three Years](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Customer_Three_Years.xlsx)** | How much each customer buys: two full years, and this year against the same months of last year. |
 | <a href="https://sladela.github.io/excel-templates/templates/sales-by-product-family.html"><img src="images/b_Sales_by_Product_Family.png" width="180" alt="Sales by Product Family"></a> | **[Sales by Product Family](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Product_Family.xlsx)** | How much each family of products sells, compared with last year. |
+| <a href="https://sladela.github.io/excel-templates/templates/sales-by-product-three-years.html"><img src="images/b_Sales_by_Product_Three_Years.png" width="180" alt="Sales by Product Three Years"></a> | **[Sales by Product Three Years](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Product_Three_Years.xlsx)** | Sales by activity, sub-activity, family and reference: two full years, and this year against the same months of last year. |
 | <a href="https://sladela.github.io/excel-templates/templates/sales-by-agent.html"><img src="images/b_Sales_by_Agent.png" width="180" alt="Sales by Agent"></a> | **[Sales by Agent](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Agent.xlsx)** | How much each sales person sells, compared with last year and with the target. |
+| <a href="https://sladela.github.io/excel-templates/templates/sales-by-agent-three-years.html"><img src="images/b_Sales_by_Agent_Three_Years.png" width="180" alt="Sales by Agent Three Years"></a> | **[Sales by Agent Three Years](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Agent_Three_Years.xlsx)** | How much each sales person sells: two full years, and this year against the same months of last year. |
 | <a href="https://sladela.github.io/excel-templates/templates/sales-by-country.html"><img src="images/b_Sales_by_Country.png" width="180" alt="Sales by Country"></a> | **[Sales by Country](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Country.xlsx)** | How much each country sells, and how much each customer buys there. |
+| <a href="https://sladela.github.io/excel-templates/templates/sales-by-country-three-years.html"><img src="images/b_Sales_by_Country_Three_Years.png" width="180" alt="Sales by Country Three Years"></a> | **[Sales by Country Three Years](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_by_Country_Three_Years.xlsx)** | How much each country sells: two full years, and this year against the same months of last year. |
 | <a href="https://sladela.github.io/excel-templates/templates/sales-month-by-month.html"><img src="images/b_Sales_Month_by_Month.png" width="180" alt="Sales Month by Month"></a> | **[Sales Month by Month](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Sales_Month_by_Month.xlsx)** | The sales of each month, compared with last year and with the target. |
 | <a href="https://sladela.github.io/excel-templates/templates/new-customers.html"><img src="images/b_New_Customers.png" width="180" alt="New Customers"></a> | **[New Customers](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/New_Customers.xlsx)** | How many new customers you won this year, in which product line and how much they buy. |
 | <a href="https://sladela.github.io/excel-templates/templates/customers-by-product-line.html"><img src="images/b_Customers_by_Product_Line.png" width="180" alt="Customers by Product Line"></a> | **[Customers by Product Line](https://github.com/Sladela/excel-templates/raw/main/sales/sales-reports/Customers_by_Product_Line.xlsx)** | Who buys what, who buys more than one line, and what you can offer to each one. |
@@ -167,6 +170,17 @@ Find a price and see what it leaves.
 | <a href="https://sladela.github.io/excel-templates/templates/discount-effect.html"><img src="images/b_Discount_Effect.png" width="180" alt="Discount Effect"></a> | **[Discount Effect](https://github.com/Sladela/excel-templates/raw/main/sales/prices-packs/Discount_Effect.xlsx)** | How many more units you must sell when you give a discount. |
 | <a href="https://sladela.github.io/excel-templates/templates/price-elasticity.html"><img src="images/b_Price_Elasticity.png" width="180" alt="Price Elasticity"></a> | **[Price Elasticity](https://github.com/Sladela/excel-templates/raw/main/sales/prices-packs/Price_Elasticity.xlsx)** | How much the units change when you move the price, and which price leaves more money. |
 | <a href="https://sladela.github.io/excel-templates/templates/contribution-margin.html"><img src="images/b_Contribution_Margin.png" width="180" alt="Contribution Margin"></a> | **[Contribution Margin](https://github.com/Sladela/excel-templates/raw/main/sales/prices-packs/Contribution_Margin.xlsx)** | How much each product leaves to pay the fixed costs of the company. |
+
+### Correlation
+
+What goes up and down together: price, sales, products and cores.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="https://sladela.github.io/excel-templates/templates/price-and-sales-correlation.html"><img src="images/b_Price_and_Sales_Correlation.png" width="180" alt="Price and Sales Correlation"></a> | **[Price and Sales Correlation](https://github.com/Sladela/excel-templates/raw/main/sales/correlation/Price_and_Sales_Correlation.xlsx)** | Do you sell less when the price goes up? One answer for each product, from your own sales. |
+| <a href="https://sladela.github.io/excel-templates/templates/products-that-move-together.html"><img src="images/b_Products_That_Move_Together.png" width="180" alt="Products That Move Together"></a> | **[Products That Move Together](https://github.com/Sladela/excel-templates/raw/main/sales/correlation/Products_That_Move_Together.xlsx)** | Which products go up and down in the same months? Useful for packs, offers and stock. |
+| <a href="https://sladela.github.io/excel-templates/templates/what-moves-your-sales.html"><img src="images/b_What_Moves_Your_Sales.png" width="180" alt="What Moves Your Sales"></a> | **[What Moves Your Sales](https://github.com/Sladela/excel-templates/raw/main/sales/correlation/What_Moves_Your_Sales.xlsx)** | Advertising, visits, price, discount: which one goes with your sales, and how many months later? |
+| <a href="https://sladela.github.io/excel-templates/templates/core-supply-and-sales-correlation.html"><img src="images/b_Core_Supply_and_Sales_Correlation.png" width="180" alt="Core Supply and Sales Correlation"></a> | **[Core Supply and Sales Correlation](https://github.com/Sladela/excel-templates/raw/main/sales/correlation/Core_Supply_and_Sales_Correlation.xlsx)** | Do the sales of each remanufactured reference depend on the old units (cores) that you receive? And on which core? |
 
 ### Licences
 
@@ -289,6 +303,9 @@ What you can promise, build or sell off.
 | Preview | Template | What it does |
 |---|---|---|
 | <a href="https://sladela.github.io/excel-templates/templates/available-stock-and-buildable-units.html"><img src="images/b_Available_Stock_and_Buildable_Units.png" width="180" alt="Available Stock and Buildable Units"></a> | **[Available Stock and Buildable Units](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Available_Stock_and_Buildable_Units.xlsx)** | Can you promise this order? Finished stock, plus the units you can build with the parts that you have. |
+| <a href="https://sladela.github.io/excel-templates/templates/reman-core-planner.html"><img src="images/b_Reman_Core_Planner.png" width="180" alt="Reman Core Planner"></a> | **[Reman Core Planner](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Reman_Core_Planner.xlsx)** | Remanufactured products: can you serve the order with the cores you have, with the customer’s cores, or do you have to buy more? |
+| <a href="https://sladela.github.io/excel-templates/templates/core-stock-and-use.html"><img src="images/b_Core_Stock_and_Use.png" width="180" alt="Core Stock and Use"></a> | **[Core Stock and Use](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Core_Stock_and_Use.xlsx)** | Old units (cores): how many you have, buy and use, and how many units you make with the customer’s own core. |
+| <a href="https://sladela.github.io/excel-templates/templates/core-use-by-reference.html"><img src="images/b_Core_Use_by_Reference.png" width="180" alt="Core Use by Reference"></a> | **[Core Use by Reference](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Core_Use_by_Reference.xlsx)** | Which references do people order without your core? The customer sends his own old unit, and you repair it. |
 | <a href="https://sladela.github.io/excel-templates/templates/stock-for-packs.html"><img src="images/b_Stock_for_Packs.png" width="180" alt="Stock for Packs"></a> | **[Stock for Packs](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Stock_for_Packs.xlsx)** | Can you build the packs of the month, when the same piece goes in several packs? |
 | <a href="https://sladela.github.io/excel-templates/templates/slow-stock-report.html"><img src="images/b_Slow_Stock_Report.png" width="180" alt="Slow Stock Report"></a> | **[Slow Stock Report](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Slow_Stock_Report.xlsx)** | Which stock does not move and how much money sleeps in it. |
 | <a href="https://sladela.github.io/excel-templates/templates/abc-xyz-analysis.html"><img src="images/b_ABC_XYZ_Analysis.png" width="180" alt="ABC XYZ Analysis"></a> | **[ABC XYZ Analysis](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/ABC_XYZ_Analysis.xlsx)** | Which products bring the money, and which ones you can predict. |
