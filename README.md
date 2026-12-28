@@ -1,6 +1,6 @@
 # Excel Templates
 
-**155 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
+**157 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
 
 **[Search and download on the website](https://sladela.github.io/excel-templates/)**
 
@@ -11,7 +11,7 @@
 | [Marketing](#marketing) | 10 | Your market, your competitors, your products and your best customers. |
 | [Logistics](#logistics) | 22 | What it costs to send and bring your goods, how to load them and when they arrive. |
 | [Stock](#stock) | 19 | What to order, how much and when, and what you can promise today. |
-| [Finance](#finance) | 8 | Profit, cash, investments and customers who pay late. |
+| [Finance](#finance) | 10 | Profit, cash, investments and customers who pay late. |
 | [KPIs](#kpis) | 6 | 197 key numbers, calculated for you and explained in simple words. |
 
 There is also a [3D pallet loader](https://sladela.github.io/excel-templates/pallet-3d.html): write the boxes of an order and see how to put them on pallets.
@@ -338,7 +338,9 @@ Where the money goes, and if there is enough.
 |---|---|---|
 | <a href="https://sladela.github.io/excel-templates/templates/profit-and-loss-in-percent.html"><img src="images/b_Profit_and_Loss_in_Percent.png" width="180" alt="Profit and Loss in Percent"></a> | **[Profit and Loss in Percent](https://github.com/Sladela/excel-templates/raw/main/finance/profit-cash/Profit_and_Loss_in_Percent.xlsx)** | Where each 100 that you sell goes, compared over three years. |
 | <a href="https://sladela.github.io/excel-templates/templates/budget-and-real.html"><img src="images/b_Budget_and_Real.png" width="180" alt="Budget and Real"></a> | **[Budget and Real](https://github.com/Sladela/excel-templates/raw/main/finance/profit-cash/Budget_and_Real.xlsx)** | The plan against what really happened, line by line. |
+| <a href="https://sladela.github.io/excel-templates/templates/cash-flow-statement.html"><img src="images/b_Cash_Flow_Statement.png" width="180" alt="Cash Flow Statement"></a> | **[Cash Flow Statement](https://github.com/Sladela/excel-templates/raw/main/finance/profit-cash/Cash_Flow_Statement.xlsx)** | Where the cash really comes from and where it goes, month by month: daily business, investments, and loans or owners. |
 | <a href="https://sladela.github.io/excel-templates/templates/cash-flow-forecast.html"><img src="images/b_Cash_Flow_Forecast.png" width="180" alt="Cash Flow Forecast"></a> | **[Cash Flow Forecast](https://github.com/Sladela/excel-templates/raw/main/finance/profit-cash/Cash_Flow_Forecast.xlsx)** | Will there be enough money in the bank each month? |
+| <a href="https://sladela.github.io/excel-templates/templates/cash-conversion-cycle.html"><img src="images/b_Cash_Conversion_Cycle.png" width="180" alt="Cash Conversion Cycle"></a> | **[Cash Conversion Cycle](https://github.com/Sladela/excel-templates/raw/main/finance/profit-cash/Cash_Conversion_Cycle.xlsx)** | How many days your money sleeps: from the day when you pay the supplier to the day when the customer pays you. |
 | <a href="https://sladela.github.io/excel-templates/templates/late-payments.html"><img src="images/b_Late_Payments.png" width="180" alt="Late Payments"></a> | **[Late Payments](https://github.com/Sladela/excel-templates/raw/main/finance/profit-cash/Late_Payments.xlsx)** | Who owes you money, how much and since when. |
 | <a href="https://sladela.github.io/excel-templates/templates/dupont-analysis.html"><img src="images/b_DuPont_Analysis.png" width="180" alt="DuPont Analysis"></a> | **[DuPont Analysis](https://github.com/Sladela/excel-templates/raw/main/finance/profit-cash/DuPont_Analysis.xlsx)** | Why the return for the owners goes up or down: margin, speed or debt. |
 
