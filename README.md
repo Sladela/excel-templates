@@ -1,6 +1,6 @@
 # Excel Templates
 
-**146 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
+**155 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
 
 **[Search and download on the website](https://sladela.github.io/excel-templates/)**
 
@@ -9,8 +9,8 @@
 | [Project management](#project-management) | 48 | Plan a project, follow it every week and close it well. |
 | [Sales](#sales) | 42 | What you sell, to whom, at what price, and if you will reach the target. |
 | [Marketing](#marketing) | 10 | Your market, your competitors, your products and your best customers. |
-| [Logistics](#logistics) | 21 | What it costs to send and bring your goods, how to load them and when they arrive. |
-| [Stock](#stock) | 11 | What to order, how much and when, and what you can promise today. |
+| [Logistics](#logistics) | 22 | What it costs to send and bring your goods, how to load them and when they arrive. |
+| [Stock](#stock) | 19 | What to order, how much and when, and what you can promise today. |
 | [Finance](#finance) | 8 | Profit, cash, investments and customers who pay late. |
 | [KPIs](#kpis) | 6 | 197 key numbers, calculated for you and explained in simple words. |
 
@@ -279,6 +279,7 @@ What leaves today, what is late and what each pallet costs.
 | <a href="https://sladela.github.io/excel-templates/templates/on-time-deliveries.html"><img src="images/b_On_Time_Deliveries.png" width="180" alt="On Time Deliveries"></a> | **[On Time Deliveries](https://github.com/Sladela/excel-templates/raw/main/logistics/orders-warehouse/On_Time_Deliveries.xlsx)** | How many orders arrive on time, complete and without damage (OTIF). |
 | <a href="https://sladela.github.io/excel-templates/templates/order-date-planner.html"><img src="images/b_Order_Date_Planner.png" width="180" alt="Order Date Planner"></a> | **[Order Date Planner](https://github.com/Sladela/excel-templates/raw/main/logistics/orders-warehouse/Order_Date_Planner.xlsx)** | When you must order so that the goods arrive in time. |
 | <a href="https://sladela.github.io/excel-templates/templates/order-lead-time.html"><img src="images/b_Order_Lead_Time.png" width="180" alt="Order Lead Time"></a> | **[Order Lead Time](https://github.com/Sladela/excel-templates/raw/main/logistics/orders-warehouse/Order_Lead_Time.xlsx)** | How many days each part of an order takes, and where you lose the time. |
+| <a href="https://sladela.github.io/excel-templates/templates/order-fill-rate.html"><img src="images/b_Order_Fill_Rate.png" width="180" alt="Order Fill Rate"></a> | **[Order Fill Rate](https://github.com/Sladela/excel-templates/raw/main/logistics/orders-warehouse/Order_Fill_Rate.xlsx)** | How much of what customers order you can send at once, and what is still waiting. |
 | <a href="https://sladela.github.io/excel-templates/templates/warehouse-cost-per-pallet.html"><img src="images/b_Warehouse_Cost_per_Pallet.png" width="180" alt="Warehouse Cost per Pallet"></a> | **[Warehouse Cost per Pallet](https://github.com/Sladela/excel-templates/raw/main/logistics/orders-warehouse/Warehouse_Cost_per_Pallet.xlsx)** | What it costs to keep a pallet, to receive it, to prepare an order line and to send it. |
 
 ## Stock
@@ -295,6 +296,9 @@ How much to buy and when, so that you do not run out.
 | <a href="https://sladela.github.io/excel-templates/templates/safety-stock-calculator.html"><img src="images/b_Safety_Stock_Calculator.png" width="180" alt="Safety Stock Calculator"></a> | **[Safety Stock Calculator](https://github.com/Sladela/excel-templates/raw/main/stock/what-to-order/Safety_Stock_Calculator.xlsx)** | How many units to keep only for bad surprises. |
 | <a href="https://sladela.github.io/excel-templates/templates/best-order-size.html"><img src="images/b_Best_Order_Size.png" width="180" alt="Best Order Size"></a> | **[Best Order Size](https://github.com/Sladela/excel-templates/raw/main/stock/what-to-order/Best_Order_Size.xlsx)** | The order size that costs the least: not too many deliveries and not too much stock (EOQ). |
 | <a href="https://sladela.github.io/excel-templates/templates/stock-forecast.html"><img src="images/b_Stock_Forecast.png" width="180" alt="Stock Forecast"></a> | **[Stock Forecast](https://github.com/Sladela/excel-templates/raw/main/stock/what-to-order/Stock_Forecast.xlsx)** | One item, twelve months: will you run out, and when? |
+| <a href="https://sladela.github.io/excel-templates/templates/forecast-accuracy.html"><img src="images/b_Forecast_Accuracy.png" width="180" alt="Forecast Accuracy"></a> | **[Forecast Accuracy](https://github.com/Sladela/excel-templates/raw/main/stock/what-to-order/Forecast_Accuracy.xlsx)** | How near your forecast was to the real sales, and if it is better than a very simple one. |
+| <a href="https://sladela.github.io/excel-templates/templates/customer-forecast-check.html"><img src="images/b_Customer_Forecast_Check.png" width="180" alt="Customer Forecast Check"></a> | **[Customer Forecast Check](https://github.com/Sladela/excel-templates/raw/main/stock/what-to-order/Customer_Forecast_Check.xlsx)** | Can you trust the forecast that your customer sends? It compares what he announced with what he really ordered. |
+| <a href="https://sladela.github.io/excel-templates/templates/supplier-delivery-report.html"><img src="images/b_Supplier_Delivery_Report.png" width="180" alt="Supplier Delivery Report"></a> | **[Supplier Delivery Report](https://github.com/Sladela/excel-templates/raw/main/stock/what-to-order/Supplier_Delivery_Report.xlsx)** | Which suppliers keep their dates, send everything and send it well, and how many days they really need. |
 
 ### What you have
 
@@ -309,6 +313,18 @@ What you can promise, build or sell off.
 | <a href="https://sladela.github.io/excel-templates/templates/stock-for-packs.html"><img src="images/b_Stock_for_Packs.png" width="180" alt="Stock for Packs"></a> | **[Stock for Packs](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Stock_for_Packs.xlsx)** | Can you build the packs of the month, when the same piece goes in several packs? |
 | <a href="https://sladela.github.io/excel-templates/templates/slow-stock-report.html"><img src="images/b_Slow_Stock_Report.png" width="180" alt="Slow Stock Report"></a> | **[Slow Stock Report](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/Slow_Stock_Report.xlsx)** | Which stock does not move and how much money sleeps in it. |
 | <a href="https://sladela.github.io/excel-templates/templates/abc-xyz-analysis.html"><img src="images/b_ABC_XYZ_Analysis.png" width="180" alt="ABC XYZ Analysis"></a> | **[ABC XYZ Analysis](https://github.com/Sladela/excel-templates/raw/main/stock/what-you-have/ABC_XYZ_Analysis.xlsx)** | Which products bring the money, and which ones you can predict. |
+
+### Value and control
+
+What your stock costs, what it gives back, and if the numbers are right.
+
+| Preview | Template | What it does |
+|---|---|---|
+| <a href="https://sladela.github.io/excel-templates/templates/cost-of-keeping-stock.html"><img src="images/b_Cost_of_Keeping_Stock.png" width="180" alt="Cost of Keeping Stock"></a> | **[Cost of Keeping Stock](https://github.com/Sladela/excel-templates/raw/main/stock/stock-value/Cost_of_Keeping_Stock.xlsx)** | What it really costs you to keep stock for one year: money, space, people, insurance and losses. |
+| <a href="https://sladela.github.io/excel-templates/templates/profit-on-stock.html"><img src="images/b_Profit_on_Stock.png" width="180" alt="Profit on Stock"></a> | **[Profit on Stock](https://github.com/Sladela/excel-templates/raw/main/stock/stock-value/Profit_on_Stock.xlsx)** | How much profit each product gives for the money that sleeps in its stock (GMROI). |
+| <a href="https://sladela.github.io/excel-templates/templates/stock-value-check.html"><img src="images/b_Stock_Value_Check.png" width="180" alt="Stock Value Check"></a> | **[Stock Value Check](https://github.com/Sladela/excel-templates/raw/main/stock/stock-value/Stock_Value_Check.xlsx)** | How much your stock is really worth: the cost, or what you can still get for it if that is less. |
+| <a href="https://sladela.github.io/excel-templates/templates/average-cost-of-stock.html"><img src="images/b_Average_Cost_of_Stock.png" width="180" alt="Average Cost of Stock"></a> | **[Average Cost of Stock](https://github.com/Sladela/excel-templates/raw/main/stock/stock-value/Average_Cost_of_Stock.xlsx)** | What one unit costs you today, when every purchase had a different price. |
+| <a href="https://sladela.github.io/excel-templates/templates/stock-count-check.html"><img src="images/b_Stock_Count_Check.png" width="180" alt="Stock Count Check"></a> | **[Stock Count Check](https://github.com/Sladela/excel-templates/raw/main/stock/stock-value/Stock_Count_Check.xlsx)** | Is the stock in the computer the same as the stock on the shelf? What is missing, how much money, and why. |
 
 ## Finance
 
