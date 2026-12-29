@@ -1,6 +1,6 @@
 # Excel Templates
 
-**157 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
+**158 free Excel templates, by area.** Each one does one thing, has a finished example and explains the result. No macros.
 
 **[Search and download on the website](https://sladela.github.io/excel-templates/)**
 
@@ -9,7 +9,7 @@
 | [Project management](#project-management) | 48 | Plan a project, follow it every week and close it well. |
 | [Sales](#sales) | 42 | What you sell, to whom, at what price, and if you will reach the target. |
 | [Marketing](#marketing) | 10 | Your market, your competitors, your products and your best customers. |
-| [Logistics](#logistics) | 22 | What it costs to send and bring your goods, how to load them and when they arrive. |
+| [Logistics](#logistics) | 23 | What it costs to send and bring your goods, how to load them and when they arrive. |
 | [Stock](#stock) | 19 | What to order, how much and when, and what you can promise today. |
 | [Finance](#finance) | 10 | Profit, cash, investments and customers who pay late. |
 | [KPIs](#kpis) | 6 | 197 key numbers, calculated for you and explained in simple words. |
@@ -251,6 +251,7 @@ From the boxes to the pallet, the truck and the container.
 | Preview | Template | What it does |
 |---|---|---|
 | <a href="https://sladela.github.io/excel-templates/templates/order-packing-planner.html"><img src="images/b_Order_Packing_Planner.png" width="180" alt="Order Packing Planner"></a> | **[Order Packing Planner](https://github.com/Sladela/excel-templates/raw/main/logistics/packing-loading/Order_Packing_Planner.xlsx)**<br>[Example](https://github.com/Sladela/excel-templates/raw/main/logistics/packing-loading/Order_Packing_Planner_Example.xlsx) | From the units of an order to the boxes, the cases and the pallets. It tries each box standing, lying and turned, and compares the cost of each plan. |
+| <a href="https://sladela.github.io/excel-templates/templates/best-shipping-box-3d.html"><img src="images/b_Best_Shipping_Box_3D.png" width="180" alt="Best Shipping Box 3D"></a> | **[Best Shipping Box 3D](https://github.com/Sladela/excel-templates/raw/main/logistics/packing-loading/Best_Shipping_Box_3D.xlsx)**<br>[Example](https://github.com/Sladela/excel-templates/raw/main/logistics/packing-loading/Best_Shipping_Box_3D_Example.xlsx) | Write your order. It finds the smallest shipping box that takes everything, and shows in 3D how to place it. |
 | <a href="https://sladela.github.io/excel-templates/templates/pallet-loading-calculator.html"><img src="images/b_Pallet_Loading_Calculator.png" width="180" alt="Pallet Loading Calculator"></a> | **[Pallet Loading Calculator](https://github.com/Sladela/excel-templates/raw/main/logistics/packing-loading/Pallet_Loading_Calculator.xlsx)** | How many boxes and units fit on one pallet, and how many pallets an order needs. |
 | <a href="https://sladela.github.io/excel-templates/templates/best-box-position.html"><img src="images/b_Best_Box_Position.png" width="180" alt="Best Box Position"></a> | **[Best Box Position](https://github.com/Sladela/excel-templates/raw/main/logistics/packing-loading/Best_Box_Position.xlsx)** | The best way to put one box in your pallets and shipping boxes: standing, lying or turned. |
 | <a href="https://sladela.github.io/excel-templates/templates/container-and-truck-loading.html"><img src="images/b_Container_and_Truck_Loading.png" width="180" alt="Container and Truck Loading"></a> | **[Container and Truck Loading](https://github.com/Sladela/excel-templates/raw/main/logistics/packing-loading/Container_and_Truck_Loading.xlsx)** | How many pallets fit in a truck or a container, and which one is cheaper for each unit. |
