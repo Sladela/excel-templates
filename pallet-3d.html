@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" style="--a:#E08A1E"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" style="--a:#12A87B"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>3D Pallet Loader: see how to put your boxes on a pallet</title>
 <meta name="description" content="Write the boxes of an order and see in 3D how to put them on pallets, step by step. Free, with no sign-up. Your data stays in your browser.">
 <meta property="og:title" content="3D Pallet Loader"><meta property="og:description" content="Write the boxes of an order and see in 3D how to put them on pallets, step by step."><meta property="og:image" content="https://sladela.github.io/excel-templates/images/pallet_3d.png"><meta property="og:url" content="https://sladela.github.io/excel-templates/pallet-3d.html">
@@ -206,7 +206,7 @@ float l=K.y>.5?2.1:1.;float e=min(d.x/w.x,d.y/w.y);c=mix((K.x<-1.5?vec3(.52,.57,
   const picture = (W, H, white) => { paint(W, H); const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); if (white) { g.fillStyle = '#fff'; g.fillRect(0, 0, W, H) } g.drawImage(cv, 0, 0); draw(); return c.toDataURL('image/png') };
   return { set, look, zoom, picture, V, draw } }
 
-const $ = i => document.getElementById(i), COL = ['#F2B84B', '#5CC8A4', '#7FB2F0', '#F08A7B', '#C3A3EC', '#B9D35A', '#F3A3CF', '#5FCBDD', '#D9B08C', '#A9B4C4', '#FFD98A', '#8FE0B0', '#9AA5F5', '#E5C1B5', '#C9D6DF', '#E0A84B'];
+const $ = i => document.getElementById(i), COL = ['#7FE0BF', '#DCE3F0', '#12A87B', '#A9B5C6', '#BFE9DB', '#8FA8D6', '#5CC8A4', '#C9D6DF', '#3CBF96', '#E2F5EE', '#B9C9E8', '#9FDCC6', '#8592A6', '#D5DBE4', '#74B9A2', '#EEF1F5'];
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255), esc = s => String(s).replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'), AB = 'ABCDEFGHIJKLMNOP';
 const num = s => { s = String(s).trim().replace(/\s/g, ''); if (/,\d{1,2}$/.test(s) && !/\..*,/.test(s) || /^\d+,\d+$/.test(s)) s = s.replace(',', '.'); else s = s.replace(/,/g, ''); return s === '' ? 0 : +s }, f1 = (x, d = 1) => (+x.toFixed(d)).toLocaleString('en-GB'), pl = (n, w) => f1(n, 0) + ' ' + w + (n === 1 ? '' : 's');
 const EX = [['Box S', 18, 14, 9, 1, 60, 0, 0], ['Box M', 28, 19, 12, 3.4, 90, 0, 0], ['Box L', 40, 30, 20, 5, 28, 0, 0], ['Box XL, long', 58, 20, 18, 3.6, 8, 0, 0], ['Box U, glass', 25, 25, 35, 2.7, 6, 1, 1]];
